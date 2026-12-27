@@ -14,8 +14,9 @@ import {
   getStoryDisplayImage,
   homeBucketImages,
   homeWhyImage,
+  pageHeroes,
 } from "@/lib/media";
-import { resolveHeroSlides } from "@/lib/hero-slides";
+import { HeroVideo } from "@/components/home/HeroVideo";
 import { siteConfig } from "@/content/site";
 import { aboutContent } from "@/content/about";
 import { getFeaturedStories } from "@/content/stories";
@@ -26,7 +27,7 @@ export const metadata = pageMetadata({
   title: "Electech MEP Contractor Dubai | Electrical, HVAC & Plumbing",
   description:
     "MEP installation, upgrades and maintenance in Dubai for villas, offices, retail and hospitality.",
-  image: "/images/heroes/hero-02-electrical-installation.jpg",
+  image: "/images/heroes/home-hero-poster.jpg",
   path: "/",
   absoluteTitle: true,
 });
@@ -34,8 +35,33 @@ export const metadata = pageMetadata({
 export default function HomePage() {
   const stories = getFeaturedStories(3);
   const testimonials = getFeaturedTestimonials();
-  const hero = resolveHeroSlides()[0]!;
-  const [featuredBucket, ...restBuckets] = BUCKETS;
+  const capabilityCards = [
+    {
+      title: "Building Intelligence",
+      href: "/solutions/building-intelligence",
+      summary:
+        "Connected villas, workplaces and commercial properties through practical engineering and trusted technology partnerships.",
+      image: pageHeroes.buildingIntelligence,
+    },
+    {
+      title: BUCKETS[1].short,
+      href: BUCKETS[1].href,
+      summary: BUCKETS[1].summary,
+      image: homeBucketImages[BUCKETS[1].id],
+    },
+    {
+      title: "Integrated MEP",
+      href: BUCKETS[0].href,
+      summary: BUCKETS[0].summary,
+      image: homeBucketImages[BUCKETS[0].id],
+    },
+    ...BUCKETS.slice(2).map((bucket) => ({
+      title: bucket.short,
+      href: bucket.href,
+      summary: bucket.summary,
+      image: homeBucketImages[bucket.id],
+    })),
+  ];
 
 
   return (
@@ -43,7 +69,10 @@ export default function HomePage() {
       <section className="relative overflow-hidden bg-[#0a1428]">
         <div className="relative min-h-[70vh]">
           <div className="absolute inset-0">
-            <PhotoMedia image={hero} priority sizes="100vw" />
+            <HeroVideo
+              src="/videos/home-hero.mp4"
+              poster="/images/heroes/home-hero-poster.jpg"
+            />
           </div>
           <div className="pointer-events-none absolute inset-0 z-[1] photo-scrim-left" />
           <div className="container-site relative z-[2] flex min-h-[70vh] flex-col justify-center py-16 md:py-20">
@@ -127,7 +156,7 @@ export default function HomePage() {
       <Section tone="mist">
         <div className="mb-8 flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
           <h2 className="max-w-xl text-[2.5rem] font-bold text-navy md:text-[2.75rem]">
-            Five Capabilities. One Coordinated Team.
+            Six Capabilities. One Coordinated Team.
           </h2>
           <Link
             href="/solutions"
@@ -137,53 +166,26 @@ export default function HomePage() {
           </Link>
         </div>
 
-        <div className="grid gap-4 lg:grid-cols-2 lg:grid-rows-2">
-          {featuredBucket ? (
-            <FadeIn className="lg:row-span-2">
+        <div className="grid gap-4 md:grid-cols-2">
+          {capabilityCards.map((card, i) => (
+            <FadeIn key={card.href} delay={i * 0.04}>
               <Link
-                href={featuredBucket.href}
-                className="group relative block h-full min-h-[420px] overflow-hidden rounded-md lg:min-h-full"
-              >
-                <PhotoMedia
-                  image={homeBucketImages[featuredBucket.id]}
-                  sizes="(max-width: 1024px) 100vw, 50vw"
-                  className="transition duration-500 group-hover:scale-105"
-                />
-                <div className="pointer-events-none absolute inset-0 photo-scrim" />
-                <div className="absolute inset-x-0 bottom-0 p-6 md:p-8">
-                  <h3 className="font-display text-2xl font-bold !text-white md:text-3xl">
-                    Integrated MEP
-                  </h3>
-                  <p className="mt-2 max-w-md text-[15px] text-white/90">
-                    {featuredBucket.summary}
-                  </p>
-                  <span className="mt-4 inline-flex items-center gap-2 text-[15px] font-semibold text-white">
-                    View solution <ArrowRight className="h-4 w-4" />
-                  </span>
-                </div>
-              </Link>
-            </FadeIn>
-          ) : null}
-
-          {restBuckets.map((bucket, i) => (
-            <FadeIn key={bucket.id} delay={i * 0.04}>
-              <Link
-                href={bucket.href}
+                href={card.href}
                 className="group flex h-full flex-col overflow-hidden rounded-md border border-navy/10 bg-white"
               >
                 <div className="relative aspect-[16/9] overflow-hidden">
                   <PhotoMedia
-                    image={homeBucketImages[bucket.id]}
-                    sizes="(max-width: 768px) 100vw, 25vw"
+                    image={card.image}
+                    sizes="(max-width: 768px) 100vw, 50vw"
                     className="transition duration-500 group-hover:scale-105"
                   />
                 </div>
                 <div className="flex flex-1 flex-col p-4">
                   <h3 className="font-display text-lg font-bold text-navy">
-                    {bucket.short}
+                    {card.title}
                   </h3>
                   <p className="mt-1 flex-1 text-[15px] text-slate-dark">
-                    {bucket.summary}
+                    {card.summary}
                   </p>
                   <span className="mt-3 inline-flex items-center gap-1 text-[15px] font-semibold text-navy group-hover:text-green">
                     Explore <ArrowRight className="h-4 w-4" />

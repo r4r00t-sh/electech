@@ -261,7 +261,11 @@ export const pageHeroes = {
  * integrated switchgear / plant corridor.
  */
 export const homeBucketImages: Record<BucketId, MediaRef> = {
-  mep: media.mepPlant,
+  mep: {
+    src: "/images/pages/integrated-mep-technician.jpg",
+    alt: "Electech team reviewing coordinated MEP services beneath ceiling ductwork and pipework",
+    objectPosition: "center 42%",
+  },
   "mechanical-plumbing": {
     src: "/images/pages/mechanical-plumbing-technician.jpg",
     alt: "Electech technician inspecting HVAC plant, ductwork and booster pumps",
