@@ -25,7 +25,7 @@ const nav = [
     label: "Our Services",
     href: "/solutions/mep",
     children: [
-      ...BUCKETS.filter((b) => b.id !== "mep").map((b) => ({
+      ...BUCKETS.map((b) => ({
         label: b.short,
         href: b.href,
       })),

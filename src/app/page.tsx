@@ -37,11 +37,10 @@ export default function HomePage() {
   const testimonials = getFeaturedTestimonials();
   const capabilityCards = [
     {
-      title: "Building Intelligence",
-      href: "/solutions/building-intelligence",
-      summary:
-        "Connected villas, workplaces and commercial properties through practical engineering and trusted technology partnerships.",
-      image: homeBuildingIntelligenceImage,
+      title: "Integrated MEP",
+      href: BUCKETS[0].href,
+      summary: BUCKETS[0].summary,
+      image: homeBucketImages[BUCKETS[0].id],
     },
     {
       title: BUCKETS[1].short,
@@ -49,18 +48,19 @@ export default function HomePage() {
       summary: BUCKETS[1].summary,
       image: homeBucketImages[BUCKETS[1].id],
     },
-    {
-      title: "Integrated MEP",
-      href: BUCKETS[0].href,
-      summary: BUCKETS[0].summary,
-      image: homeBucketImages[BUCKETS[0].id],
-    },
     ...BUCKETS.slice(2).map((bucket) => ({
       title: bucket.short,
       href: bucket.href,
       summary: bucket.summary,
       image: homeBucketImages[bucket.id],
     })),
+    {
+      title: "Building Intelligence",
+      href: "/solutions/building-intelligence",
+      summary:
+        "Connected villas, workplaces and commercial properties through practical engineering and trusted technology partnerships.",
+      image: homeBuildingIntelligenceImage,
+    },
   ];
 
 
