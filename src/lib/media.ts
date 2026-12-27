@@ -284,6 +284,12 @@ export const homeBucketImages: Record<BucketId, MediaRef> = {
   },
 };
 
+/** Homepage Building Intelligence card photo. */
+export const homeBuildingIntelligenceImage: MediaRef = {
+  src: "/images/pages/building-intelligence-control-panel.jpg",
+  alt: "Smart home control panel being used in a villa living room overlooking the Dubai skyline",
+};
+
 /** Why-choose panel on home — craftsmanship / delivery, not ELV racks */
 export const homeWhyImage: MediaRef = {
   ...works.commercialOffice,

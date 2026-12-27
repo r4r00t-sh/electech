@@ -13,8 +13,8 @@ import { getFeaturedTestimonials } from "@/content/testimonials";
 import {
   getStoryDisplayImage,
   homeBucketImages,
+  homeBuildingIntelligenceImage,
   homeWhyImage,
-  pageHeroes,
 } from "@/lib/media";
 import { HeroVideo } from "@/components/home/HeroVideo";
 import { siteConfig } from "@/content/site";
@@ -41,7 +41,7 @@ export default function HomePage() {
       href: "/solutions/building-intelligence",
       summary:
         "Connected villas, workplaces and commercial properties through practical engineering and trusted technology partnerships.",
-      image: pageHeroes.buildingIntelligence,
+      image: homeBuildingIntelligenceImage,
     },
     {
       title: BUCKETS[1].short,
