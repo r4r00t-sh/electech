@@ -37,8 +37,15 @@ function showUnapprovedLogos() {
   return process.env.NODE_ENV !== "production";
 }
 
+/** Quality logos only — SVG/WebP from official sources (`logoType` set). */
+export function hasQualityLogo(client: ClientRecord) {
+  return client.logoType === "svg" || client.logoType === "raster";
+}
+
 export function getVisibleClients() {
-  const all = [...clients].sort((a, b) => a.order - b.order);
+  const all = [...clients]
+    .filter(hasQualityLogo)
+    .sort((a, b) => a.order - b.order);
   if (showUnapprovedLogos()) return all;
   return all.filter((c) => c.approved);
 }

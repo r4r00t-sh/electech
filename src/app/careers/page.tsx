@@ -67,7 +67,9 @@ export default function CareersPage() {
             title="Applications"
             description="Please send your CV with your trade, experience and contact details using the application form below."
           />
-          <CareersForm />
+          <div className="max-w-xl">
+            <CareersForm />
+          </div>
         </div>
       </Section>
 

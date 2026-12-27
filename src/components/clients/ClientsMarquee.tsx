@@ -30,12 +30,12 @@ export function ClientsMarquee({
   if (!logos.length) return null;
 
   return (
-    <div>
-      <div className="mb-6">
+    <section className="section-pad overflow-x-hidden bg-mist">
+      <div className="container-site mb-6">
         <h2 className="text-center text-[2rem] font-bold text-navy md:text-left md:text-[2.25rem]">
           {title}
         </h2>
-        <p className="mt-2 text-center text-[15px] text-slate-dark md:text-left">
+        <p className="mt-2 max-w-[70ch] text-center text-[15px] text-slate-dark md:text-left">
           {CAPTION}
         </p>
       </div>
@@ -63,6 +63,6 @@ export function ClientsMarquee({
           ))}
         </div>
       </div>
-    </div>
+    </section>
   );
 }

@@ -58,7 +58,7 @@ export function SectionHeading({
       {description ? (
         <p
           className={cn(
-            "mt-3 text-base md:text-lg",
+            "mt-3 max-w-[70ch] text-base md:text-lg",
             light ? "text-white/75" : "text-slate-dark",
           )}
         >

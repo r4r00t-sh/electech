@@ -39,7 +39,7 @@ export default function ClientsPage() {
         </ul>
         {!clients.length ? (
           <p className="mt-6 text-slate-dark">
-            Client logos appear here once publication permissions are confirmed.
+            Client logos appear here once high-quality brand files are available.
           </p>
         ) : null}
       </Section>

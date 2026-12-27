@@ -31,7 +31,7 @@ export default function ContactPage() {
       </Section>
 
       <Section tone="mist">
-        <div className="grid gap-10 lg:grid-cols-[1.1fr_0.9fr]">
+        <div className="grid max-w-5xl gap-10 lg:grid-cols-[1.1fr_0.9fr]">
           <div>
             <p className="prose-mep max-w-2xl text-slate-dark">
               Planning a commercial fit-out, premium villa upgrade or maintenance

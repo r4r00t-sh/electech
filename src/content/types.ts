@@ -38,16 +38,27 @@ export type Story = {
   published?: boolean;
 };
 
+export type TestimonialImage = {
+  src: string;
+  alt: string;
+  width: number;
+  height: number;
+  objectPosition?: string;
+};
+
 export type Testimonial = {
   id: string;
+  clientName: string;
+  title?: string;
+  subtitle?: string;
+  description?: string;
+  logo?: string;
+  logoAlt?: string;
   quote: string;
-  name: string;
-  role: string;
-  company: string;
-  buckets: BucketId[];
-  featured?: boolean;
-  storySlug?: string;
-  verified: boolean;
+  quoteApproved: boolean;
+  attribution?: string;
+  mainImage: TestimonialImage;
+  images?: TestimonialImage[];
 };
 
 export type BlogPost = {

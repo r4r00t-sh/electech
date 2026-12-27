@@ -34,7 +34,7 @@ export default function SolutionsLandingPage() {
               href={bucket.href}
               className="group grid gap-4 overflow-hidden rounded-[var(--radius-card)] border border-navy/8 bg-mist transition hover:bg-white hover:shadow-[var(--shadow-card)] md:grid-cols-[200px_1fr_auto] md:items-center"
             >
-              <div className="relative aspect-[16/10] md:aspect-auto md:h-full md:min-h-[140px]">
+              <div className="relative aspect-[16/10] md:aspect-[4/3] md:min-h-[140px]">
                 <PhotoMedia
                   image={homeBucketImages[bucket.id]}
                   sizes="(max-width: 768px) 100vw, 200px"
@@ -56,7 +56,7 @@ export default function SolutionsLandingPage() {
             href="/solutions/building-intelligence"
             className="group grid gap-4 overflow-hidden rounded-[var(--radius-card)] border border-navy/8 bg-mist transition hover:bg-white hover:shadow-[var(--shadow-card)] md:grid-cols-[200px_1fr_auto] md:items-center"
           >
-            <div className="relative aspect-[16/10] md:aspect-auto md:h-full md:min-h-[140px]">
+            <div className="relative aspect-[16/10] md:aspect-[4/3] md:min-h-[140px]">
               <PhotoMedia
                 image={pageHeroes.buildingIntelligence}
                 sizes="(max-width: 768px) 100vw, 200px"

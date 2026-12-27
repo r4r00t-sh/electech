@@ -120,14 +120,11 @@ body {
 }
 
 .container-site {
-  width: min(100% - 3rem, 1280px);
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1680px;
   margin-inline: auto;
-}
-
-@media (min-width: 1024px) {
-  .container-site {
-    width: min(100% - 4rem, 1280px);
-  }
+  padding-inline: clamp(16px, 4vw, 64px);
 }
 
 .section-pad {
@@ -144,7 +141,7 @@ body {
 }
 
 .prose-mep {
-  max-width: 68ch;
+  max-width: 70ch;
   color: var(--color-slate-dark);
   font-size: 17px;
   line-height: 1.65;

@@ -29,19 +29,13 @@ export function TestimonialsBanner({
 
   if (!items.length) return null;
   const current = items[index];
-  const sideImage = current.storySlug
-    ? getStoryDisplayImage(current.storySlug)
+  const sideImage = current.mainImage?.src
+    ? { src: current.mainImage.src, alt: current.mainImage.alt }
     : getStoryDisplayImage("");
 
-  // Role + company only (docx provides roles / attributions, not personal names).
-  // If role already includes the full attribution, skip repeating company.
-  const attribution = (() => {
-    const role = current.role?.trim() ?? "";
-    const company = current.company?.trim() ?? "";
-    if (!company) return role;
-    if (role.includes(company)) return role;
-    return [role, company].filter(Boolean).join(", ");
-  })();
+  const attribution = current.attribution
+    ? `${current.attribution}, ${current.clientName}`
+    : current.clientName;
 
   const onTouchStart = (e: React.TouchEvent) => {
     touchStartX.current = e.changedTouches[0]?.clientX ?? null;

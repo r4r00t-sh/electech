@@ -6,7 +6,7 @@ import { FadeIn } from "@/components/ui/FadeIn";
 import { PhotoMedia } from "@/components/ui/PhotoMedia";
 import { StatsStrip } from "@/components/widgets/StatsStrip";
 import { ClientLogoStrip } from "@/components/widgets/ClientLogoStrip";
-import { TestimonialsBanner } from "@/components/widgets/TestimonialsBanner";
+import { ClientTestimonials } from "@/components/widgets/ClientTestimonials";
 import { BUCKETS } from "@/lib/buckets";
 import { getFeaturedTestimonials } from "@/content/testimonials";
 
@@ -33,7 +33,7 @@ export const metadata = pageMetadata({
 
 export default function HomePage() {
   const stories = getFeaturedStories(3);
-  const testimonials = getFeaturedTestimonials(12);
+  const testimonials = getFeaturedTestimonials();
   const hero = resolveHeroSlides()[0]!;
   const [featuredBucket, ...restBuckets] = BUCKETS;
 
@@ -86,7 +86,7 @@ export default function HomePage() {
             <h3 className="mt-2 font-display text-2xl font-bold text-navy">
               Your Trusted MEP Delivery Partner
             </h3>
-            <p className="mt-3 text-slate-dark">
+            <p className="mt-3 max-w-[70ch] text-slate-dark">
               From commercial offices and retail spaces to hospitality and
               residential projects, Electech delivers coordinated mechanical,
               electrical and plumbing works with technical expertise, reliable
@@ -107,7 +107,7 @@ export default function HomePage() {
             <h3 className="mt-2 font-display text-2xl font-bold text-navy">
               MEP Solutions for Every Space
             </h3>
-            <p className="mt-3 text-slate-dark">
+            <p className="mt-3 max-w-[70ch] text-slate-dark">
               From premium villas to commercial offices, we deliver electrical
               and lighting upgrades, HVAC, plumbing, water filtration, pumping
               systems and dependable MEP maintenance.
@@ -239,24 +239,22 @@ export default function HomePage() {
         </div>
       </Section>
 
-      <Section tone="mist">
-        <ClientLogoStrip />
-      </Section>
+      <ClientLogoStrip />
 
       {testimonials.length ? (
-        <TestimonialsBanner items={testimonials} />
+        <ClientTestimonials items={testimonials} />
       ) : null}
 
       <section className="bg-mist">
         <div className="grid lg:grid-cols-2">
-          <div className="relative min-h-[320px] lg:min-h-[520px]">
+          <div className="relative min-h-[320px] lg:min-h-[max(520px,36vw)]">
             <PhotoMedia image={homeWhyImage} sizes="50vw" />
           </div>
-          <div className="section-pad px-6 md:px-10 lg:px-14">
+          <div className="section-pad px-[clamp(16px,4vw,64px)]">
             <h2 className="text-[2.5rem] font-bold text-navy md:text-[2.75rem]">
               Why Clients Work With Electech
             </h2>
-            <p className="mt-4 max-w-xl text-[17px] text-slate-dark">
+            <p className="mt-4 max-w-[70ch] text-[17px] text-slate-dark">
               {aboutContent.homeWhy.intro}
             </p>
             <ul className="mt-8 space-y-4">
@@ -265,7 +263,7 @@ export default function HomePage() {
                   <h3 className="font-display text-[17px] font-bold text-navy">
                     {point.title}
                   </h3>
-                  <p className="mt-1 text-[15px] text-slate-dark">
+                  <p className="mt-1 max-w-[70ch] text-[15px] text-slate-dark">
                     {point.description}
                   </p>
                 </li>
@@ -280,7 +278,7 @@ export default function HomePage() {
           <h2 className="font-display text-2xl font-bold !text-white md:text-3xl">
             Planning an MEP Project?
           </h2>
-          <p className="mt-3 max-w-2xl text-white/75">
+          <p className="mt-3 max-w-[70ch] text-white/75">
             From a villa water-system upgrade to a commercial office MEP
             installation, our team can review your requirements and propose a
             practical scope of work.
