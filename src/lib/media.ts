@@ -218,9 +218,9 @@ export const pageHeroes = {
     objectPosition: "center center",
   },
   buildingIntelligence: {
-    src: "/images/pages/elv-server-racks.jpg",
-    alt: "Organised low-current infrastructure illustrating connected building systems.",
-    objectPosition: "center center",
+    src: "/images/pages/building-intelligence-cover.jpg",
+    alt: "Connected building lobby overlooking the Dubai skyline, with lighting, climate and monitoring controls.",
+    objectPosition: "58% center",
   },
 
   projects: {
