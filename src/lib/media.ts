@@ -224,9 +224,9 @@ export const pageHeroes = {
   },
 
   projects: {
-    src: "/images/heroes/hero-02-electrical-installation.jpg",
-    alt: "Electech electrical installation works on site.",
-    objectPosition: "center center",
+    src: "/images/pages/projects-office-team.jpg",
+    alt: "Electech team reviewing a tablet in a fitted office with exposed ceiling services and Dubai skyline views.",
+    objectPosition: "64% 58%",
   },
   careers: {
     src: "/images/pages/who-we-are-construction.jpg",
