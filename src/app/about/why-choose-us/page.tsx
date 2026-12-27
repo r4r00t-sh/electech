@@ -9,7 +9,7 @@ export const metadata = pageMetadata({
   title: "Why Choose Electech | Practical MEP Delivery",
   description:
     "Electech combines UAE project experience with direct technical involvement, responsive communication and accountable delivery.",
-  image: "/images/pages/electrical-installation-work.jpg",
+  image: "/images/pages/why-choose-us-cover.jpg",
   path: "/about/why-choose-us",
   absoluteTitle: true,
 });

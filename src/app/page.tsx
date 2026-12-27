@@ -80,7 +80,16 @@ export default function HomePage() {
               {siteConfig.tagline}
             </h1>
             <p className="mt-4 text-[15px] font-semibold uppercase tracking-wide text-green md:text-base">
-              {siteConfig.taglineSupport}
+              {["Mechanical", "Electrical", "Plumbing", "Maintenance"].map(
+                (item, index) => (
+                  <span key={item}>
+                    {index > 0 ? (
+                      <span className="hidden md:inline"> • </span>
+                    ) : null}
+                    <span className="block md:inline">{item}</span>
+                  </span>
+                ),
+              )}
             </p>
             <p className="mt-5 max-w-xl text-[17px] text-white/90 md:text-lg">
               Electech delivers dependable MEP installation, system upgrades and

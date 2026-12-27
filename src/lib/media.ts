@@ -203,9 +203,9 @@ export const pageHeroes = {
     objectPosition: "left center",
   },
   whyChoose: {
-    src: "/images/pages/electrical-installation-work.jpg",
-    alt: "Electech electrical installation — organised distribution board work.",
-    objectPosition: "center center",
+    src: "/images/pages/why-choose-us-cover.jpg",
+    alt: "Project team reviewing MEP drawings and a ceiling-services model in a Dubai office.",
+    objectPosition: "32% center",
   },
   certifications: {
     src: "/images/pages/certifications-documents.jpg",
