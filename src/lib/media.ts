@@ -224,9 +224,9 @@ export const pageHeroes = {
   },
 
   projects: {
-    src: "/images/pages/projects-office-team.jpg",
-    alt: "Electech team reviewing a tablet in a fitted office with exposed ceiling services and Dubai skyline views.",
-    objectPosition: "64% 58%",
+    src: "/images/pages/projects-work-cover.jpg",
+    alt: "Fitted office corridor with exposed ceiling services beside a villa with pool and landscape lighting.",
+    objectPosition: "62% center",
   },
   careers: {
     src: "/images/pages/who-we-are-construction.jpg",
