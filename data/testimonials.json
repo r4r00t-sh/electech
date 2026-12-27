@@ -1,51 +1,59 @@
 [
   {
     "id": "al-zahiya-villa",
-    "clientName": "Al Zahiya",
-    "title": "Al Zahiya – Private Villa",
-    "subtitle": "Comprehensive MEP Installation Works | Sharjah, UAE | Premium Residential",
-    "description": "Electech delivered comprehensive MEP works, including electrical, HVAC, plumbing, decorative lighting, sanitaryware installations and IT & AV containment infrastructure. The project showcases our expertise in seamlessly integrating building services with premium architectural and interior finishes, enhancing functionality, aesthetics and residential comfort.",
-    "quote": "Electech exceeded our expectations in every way. Their attention to detail and dedication to quality were evident throughout the project. We now have a beautiful home that perfectly blends modern amenities with traditional charm.",
-    "quoteApproved": true,
-    "attribution": "Property Owner",
-    "mainImage": {
+    "image": {
       "src": "/images/testimonials/WhatsApp Image 2026-12-27 at 4.33.33 AM.jpeg",
       "alt": "Al Zahiya private villa client testimonial",
       "width": 1184,
       "height": 845
+    },
+    "caption": {
+      "title": "Al Zahiya – Private Villa",
+      "lines": [
+        "Comprehensive MEP Installation Works",
+        "Location: Sharjah, UAE",
+        "Sector: Premium Residential"
+      ],
+      "paragraphs": [
+        "Electech delivered comprehensive MEP works, including electrical, HVAC, plumbing, decorative lighting, sanitaryware installations and IT & AV containment infrastructure.",
+        "The project showcases our expertise in seamlessly integrating building services with premium architectural and interior finishes, enhancing functionality, aesthetics and residential comfort."
+      ]
     }
   },
   {
     "id": "choithrams",
-    "clientName": "Choithrams",
-    "title": "Choithrams",
-    "quote": "Electech delivered exceptional MEP solutions for our supermarket, ensuring efficient lighting, comfortable cooling and reliable electrical systems. Their attention to detail and seamless coordination helped create a welcoming shopping environment while supporting our daily operational needs.",
-    "quoteApproved": true,
-    "mainImage": {
+    "image": {
       "src": "/images/testimonials/WhatsApp Image 2026-12-27 at 5.21.12 AM.jpeg",
       "alt": "Choithrams client testimonial",
+      "width": 1184,
+      "height": 845
+    },
+    "caption": {
+      "title": "Choithrams",
+      "quote": "Electech delivered exceptional MEP solutions for our supermarket, ensuring efficient lighting, comfortable cooling and reliable electrical systems. Their attention to detail and seamless coordination helped create a welcoming shopping environment while supporting our daily operational needs."
+    }
+  },
+  {
+    "id": "etisalat",
+    "image": {
+      "src": "/images/testimonials/WhatsApp Image 2026-12-27 at 4.29.12 AM.jpeg",
+      "alt": "Etisalat client testimonial",
       "width": 1184,
       "height": 845
     }
   },
   {
-    "id": "sofitel-hotel",
-    "clientName": "Sofitel",
-    "quote": "",
-    "quoteApproved": false,
-    "mainImage": {
+    "id": "hospitality-testimonial",
+    "image": {
       "src": "/images/testimonials/WhatsApp Image 2026-12-27 at 4.35.20 AM.jpeg",
-      "alt": "Hospitality client testimonial",
+      "alt": "Client testimonial",
       "width": 1184,
       "height": 845
     }
   },
   {
     "id": "real-image",
-    "clientName": "Real Image",
-    "quote": "",
-    "quoteApproved": false,
-    "mainImage": {
+    "image": {
       "src": "/images/testimonials/WhatsApp Image 2026-12-27 at 4.54.09 AM.jpeg",
       "alt": "Real Image client testimonial",
       "width": 1184,
@@ -53,13 +61,10 @@
     }
   },
   {
-    "id": "dhiraj-kumar-flat",
-    "clientName": "Captain Dhiraj Kumar",
-    "quote": "",
-    "quoteApproved": false,
-    "mainImage": {
+    "id": "residential-testimonial",
+    "image": {
       "src": "/images/testimonials/WhatsApp Image 2026-12-27 at 5.10.19 AM.jpeg",
-      "alt": "Residential client testimonial",
+      "alt": "Client testimonial",
       "width": 1184,
       "height": 845
     }

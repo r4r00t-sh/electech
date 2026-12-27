@@ -1,41 +1,77 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { ChevronLeft, ChevronRight, Pause, Play, Quote } from "lucide-react";
-import type { Testimonial } from "@/content/types";
-import { getStoryDisplayImage } from "@/lib/media";
-import { PhotoMedia } from "@/components/ui/PhotoMedia";
+import { createPortal } from "react-dom";
+import Image from "next/image";
+import { ChevronLeft, ChevronRight, Pause, Play, Quote, X } from "lucide-react";
+import type { Testimonial, TestimonialImage } from "@/content/types";
 import { cn } from "@/lib/utils";
 
-export function TestimonialsBanner({
-  items,
+function BoardImage({
+  image,
+  priority,
+  onOpen,
 }: {
-  items: Testimonial[];
-  title?: string;
+  image: TestimonialImage;
+  priority?: boolean;
+  onOpen: () => void;
 }) {
+  return (
+    <button
+      type="button"
+      onClick={onOpen}
+      className="mx-auto block w-full bg-white"
+      style={{ maxWidth: image.width }}
+      aria-label={`View ${image.alt} full screen`}
+    >
+      <Image
+        src={image.src}
+        alt={image.alt}
+        width={image.width}
+        height={image.height}
+        unoptimized
+        priority={priority}
+        className="h-auto w-full"
+        sizes="(max-width: 1023px) 100vw, 50vw"
+      />
+    </button>
+  );
+}
+
+export function TestimonialsBanner({ items }: { items: Testimonial[] }) {
   const [index, setIndex] = useState(0);
   const [paused, setPaused] = useState(false);
+  const [openId, setOpenId] = useState<string | null>(null);
   const touchStartX = useRef<number | null>(null);
 
   useEffect(() => {
-    if (paused || items.length < 2) return;
+    if (paused || openId || items.length < 2) return;
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (reduce) return;
     const id = window.setInterval(() => {
       setIndex((i) => (i + 1) % items.length);
     }, 7000);
     return () => window.clearInterval(id);
-  }, [paused, items.length]);
+  }, [paused, openId, items.length]);
+
+  useEffect(() => {
+    if (!openId) return;
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setOpenId(null);
+    };
+    window.addEventListener("keydown", onKey);
+    const previous = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    return () => {
+      window.removeEventListener("keydown", onKey);
+      document.body.style.overflow = previous;
+    };
+  }, [openId]);
 
   if (!items.length) return null;
-  const current = items[index];
-  const sideImage = current.mainImage?.src
-    ? { src: current.mainImage.src, alt: current.mainImage.alt }
-    : getStoryDisplayImage("");
-
-  const attribution = current.attribution
-    ? `${current.attribution}, ${current.clientName}`
-    : current.clientName;
+  const current = items[index] ?? items[0];
+  const caption = current.caption;
+  const openImage = items.find((item) => item.id === openId)?.image;
 
   const onTouchStart = (e: React.TouchEvent) => {
     touchStartX.current = e.changedTouches[0]?.clientX ?? null;
@@ -65,8 +101,8 @@ export function TestimonialsBanner({
       onTouchStart={onTouchStart}
       onTouchEnd={onTouchEnd}
     >
-      <div className="grid lg:grid-cols-[1.15fr_0.85fr]">
-        <div className="section-pad px-6 md:px-10 lg:px-14">
+      <div className="grid lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)]">
+        <div className="section-pad px-[clamp(16px,4vw,64px)]">
           <div className="mb-6 flex items-center justify-between gap-4">
             <h2 className="font-display text-[2.5rem] font-bold !text-white md:text-[2.75rem]">
               What our clients say
@@ -102,15 +138,42 @@ export function TestimonialsBanner({
           </div>
 
           <div aria-live="polite">
-            <Quote className="mb-4 h-8 w-8 text-green" aria-hidden />
-            <blockquote className="max-w-2xl text-xl leading-relaxed text-white md:text-2xl">
-              “{current.quote}”
-            </blockquote>
-            <footer className="mt-6">
-              <p className="text-[15px] font-medium text-white/80">
-                {attribution}
-              </p>
-            </footer>
+            {caption ? (
+              <div>
+                <h3 className="font-display text-2xl font-bold !text-white">
+                  {caption.title}
+                </h3>
+                {caption.lines?.length ? (
+                  <div className="mt-3 space-y-1 text-[15px] text-white/80">
+                    {caption.lines.map((line) => (
+                      <p key={line}>{line}</p>
+                    ))}
+                  </div>
+                ) : null}
+                {caption.paragraphs?.length || caption.quote ? (
+                  <div className="mt-6">
+                    <Quote className="mb-3 h-7 w-7 text-green" aria-hidden />
+                    {caption.paragraphs?.length ? (
+                      <div className="max-w-[70ch] space-y-3 text-lg leading-relaxed text-white md:text-xl">
+                        {caption.paragraphs.map((paragraph) => (
+                          <p key={paragraph}>{paragraph}</p>
+                        ))}
+                      </div>
+                    ) : null}
+                    {caption.quote ? (
+                      <blockquote className="max-w-[70ch] text-lg leading-relaxed text-white md:text-xl">
+                        “{caption.quote}”
+                      </blockquote>
+                    ) : null}
+                    {caption.attribution ? (
+                      <p className="mt-4 text-[15px] font-medium text-white/80">
+                        {caption.attribution}
+                      </p>
+                    ) : null}
+                  </div>
+                ) : null}
+              </div>
+            ) : null}
           </div>
 
           <div className="mt-8 flex gap-2" role="tablist" aria-label="Testimonials">
@@ -131,10 +194,49 @@ export function TestimonialsBanner({
           </div>
         </div>
 
-        <div className="relative min-h-[280px] lg:min-h-full">
-          <PhotoMedia image={sideImage} sizes="(max-width: 1024px) 100vw, 40vw" />
+        <div className="flex min-h-[280px] items-center justify-center bg-navy-deep px-4 py-6 lg:min-h-full lg:px-8 lg:py-10">
+          <BoardImage
+            image={current.image}
+            priority={index === 0}
+            onOpen={() => setOpenId(current.id)}
+          />
         </div>
       </div>
+
+      {openImage
+        ? createPortal(
+            <div
+              className="fixed inset-0 z-[80] flex items-center justify-center bg-black/85 p-4"
+              role="dialog"
+              aria-modal="true"
+              aria-label={openImage.alt}
+              onClick={() => setOpenId(null)}
+            >
+              <button
+                type="button"
+                className="absolute right-4 top-4 inline-flex h-10 w-10 items-center justify-center rounded-md bg-white text-navy"
+                aria-label="Close full screen image"
+                onClick={() => setOpenId(null)}
+              >
+                <X className="h-5 w-5" />
+              </button>
+              <div
+                className="max-h-[92vh] max-w-[96vw] overflow-auto"
+                onClick={(event) => event.stopPropagation()}
+              >
+                <Image
+                  src={openImage.src}
+                  alt={openImage.alt}
+                  width={openImage.width}
+                  height={openImage.height}
+                  unoptimized
+                  className="h-auto w-auto max-h-[92vh] max-w-[96vw]"
+                />
+              </div>
+            </div>,
+            document.body,
+          )
+        : null}
     </section>
   );
 }

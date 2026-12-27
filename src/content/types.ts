@@ -43,22 +43,20 @@ export type TestimonialImage = {
   alt: string;
   width: number;
   height: number;
-  objectPosition?: string;
+};
+
+export type TestimonialCaption = {
+  title: string;
+  lines?: string[];
+  paragraphs?: string[];
+  quote?: string;
+  attribution?: string;
 };
 
 export type Testimonial = {
   id: string;
-  clientName: string;
-  title?: string;
-  subtitle?: string;
-  description?: string;
-  logo?: string;
-  logoAlt?: string;
-  quote: string;
-  quoteApproved: boolean;
-  attribution?: string;
-  mainImage: TestimonialImage;
-  images?: TestimonialImage[];
+  image: TestimonialImage;
+  caption?: TestimonialCaption;
 };
 
 export type BlogPost = {

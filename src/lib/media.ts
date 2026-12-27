@@ -263,8 +263,14 @@ export const pageHeroes = {
 export const homeBucketImages: Record<BucketId, MediaRef> = {
   mep: media.mepPlant,
   "mechanical-plumbing": media.plumbingSmall,
-  electrical: media.electricalWide,
-  "fire-protection": media.fireWide,
+  electrical: {
+    src: "/images/pages/electrical-switchgear-technician.jpg",
+    alt: "Electech technician inspecting electrical switchgear panels",
+  },
+  "fire-protection": {
+    src: "/images/pages/fire-protection-technician.jpg",
+    alt: "Electech technician inspecting red fire-protection pipework and valves",
+  },
   maintenance: media.hvacSquare,
 };
 

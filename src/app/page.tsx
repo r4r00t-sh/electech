@@ -6,7 +6,7 @@ import { FadeIn } from "@/components/ui/FadeIn";
 import { PhotoMedia } from "@/components/ui/PhotoMedia";
 import { StatsStrip } from "@/components/widgets/StatsStrip";
 import { ClientLogoStrip } from "@/components/widgets/ClientLogoStrip";
-import { ClientTestimonials } from "@/components/widgets/ClientTestimonials";
+import { TestimonialsBanner } from "@/components/widgets/TestimonialsBanner";
 import { BUCKETS } from "@/lib/buckets";
 import { getFeaturedTestimonials } from "@/content/testimonials";
 
@@ -242,7 +242,7 @@ export default function HomePage() {
       <ClientLogoStrip />
 
       {testimonials.length ? (
-        <ClientTestimonials items={testimonials} />
+        <TestimonialsBanner items={testimonials} />
       ) : null}
 
       <section className="bg-mist">
