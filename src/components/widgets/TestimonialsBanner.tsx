@@ -1,28 +1,22 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { createPortal } from "react-dom";
 import Image from "next/image";
-import { ChevronLeft, ChevronRight, Pause, Play, Quote, X } from "lucide-react";
+import { ChevronLeft, ChevronRight, Pause, Play, Quote } from "lucide-react";
 import type { Testimonial, TestimonialImage } from "@/content/types";
 import { cn } from "@/lib/utils";
 
 function BoardImage({
   image,
   priority,
-  onOpen,
 }: {
   image: TestimonialImage;
   priority?: boolean;
-  onOpen: () => void;
 }) {
   return (
-    <button
-      type="button"
-      onClick={onOpen}
+    <div
       className="mx-auto block w-full bg-white"
       style={{ maxWidth: image.width }}
-      aria-label={`View ${image.alt} full screen`}
     >
       <Image
         src={image.src}
@@ -34,44 +28,28 @@ function BoardImage({
         className="h-auto w-full"
         sizes="(max-width: 1023px) 100vw, 50vw"
       />
-    </button>
+    </div>
   );
 }
 
 export function TestimonialsBanner({ items }: { items: Testimonial[] }) {
   const [index, setIndex] = useState(0);
   const [paused, setPaused] = useState(false);
-  const [openId, setOpenId] = useState<string | null>(null);
   const touchStartX = useRef<number | null>(null);
 
   useEffect(() => {
-    if (paused || openId || items.length < 2) return;
+    if (paused || items.length < 2) return;
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (reduce) return;
     const id = window.setInterval(() => {
       setIndex((i) => (i + 1) % items.length);
     }, 7000);
     return () => window.clearInterval(id);
-  }, [paused, openId, items.length]);
-
-  useEffect(() => {
-    if (!openId) return;
-    const onKey = (event: KeyboardEvent) => {
-      if (event.key === "Escape") setOpenId(null);
-    };
-    window.addEventListener("keydown", onKey);
-    const previous = document.body.style.overflow;
-    document.body.style.overflow = "hidden";
-    return () => {
-      window.removeEventListener("keydown", onKey);
-      document.body.style.overflow = previous;
-    };
-  }, [openId]);
+  }, [paused, items.length]);
 
   if (!items.length) return null;
   const current = items[index] ?? items[0];
   const caption = current.caption;
-  const openImage = items.find((item) => item.id === openId)?.image;
 
   const onTouchStart = (e: React.TouchEvent) => {
     touchStartX.current = e.changedTouches[0]?.clientX ?? null;
@@ -195,48 +173,9 @@ export function TestimonialsBanner({ items }: { items: Testimonial[] }) {
         </div>
 
         <div className="flex min-h-[280px] items-center justify-center bg-navy-deep px-4 py-6 lg:min-h-full lg:px-8 lg:py-10">
-          <BoardImage
-            image={current.image}
-            priority={index === 0}
-            onOpen={() => setOpenId(current.id)}
-          />
+          <BoardImage image={current.image} priority={index === 0} />
         </div>
       </div>
-
-      {openImage
-        ? createPortal(
-            <div
-              className="fixed inset-0 z-[80] flex items-center justify-center bg-black/85 p-4"
-              role="dialog"
-              aria-modal="true"
-              aria-label={openImage.alt}
-              onClick={() => setOpenId(null)}
-            >
-              <button
-                type="button"
-                className="absolute right-4 top-4 inline-flex h-10 w-10 items-center justify-center rounded-md bg-white text-navy"
-                aria-label="Close full screen image"
-                onClick={() => setOpenId(null)}
-              >
-                <X className="h-5 w-5" />
-              </button>
-              <div
-                className="max-h-[92vh] max-w-[96vw] overflow-auto"
-                onClick={(event) => event.stopPropagation()}
-              >
-                <Image
-                  src={openImage.src}
-                  alt={openImage.alt}
-                  width={openImage.width}
-                  height={openImage.height}
-                  unoptimized
-                  className="h-auto w-auto max-h-[92vh] max-w-[96vw]"
-                />
-              </div>
-            </div>,
-            document.body,
-          )
-        : null}
     </section>
   );
 }
