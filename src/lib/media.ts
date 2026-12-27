@@ -262,7 +262,10 @@ export const pageHeroes = {
  */
 export const homeBucketImages: Record<BucketId, MediaRef> = {
   mep: media.mepPlant,
-  "mechanical-plumbing": media.plumbingSmall,
+  "mechanical-plumbing": {
+    src: "/images/pages/mechanical-plumbing-technician.jpg",
+    alt: "Electech technician inspecting HVAC plant, ductwork and booster pumps",
+  },
   electrical: {
     src: "/images/pages/electrical-switchgear-technician.jpg",
     alt: "Electech technician inspecting electrical switchgear panels",
@@ -271,7 +274,10 @@ export const homeBucketImages: Record<BucketId, MediaRef> = {
     src: "/images/pages/fire-protection-technician.jpg",
     alt: "Electech technician inspecting red fire-protection pipework and valves",
   },
-  maintenance: media.hvacSquare,
+  maintenance: {
+    src: "/images/pages/maintenance-technician.jpg",
+    alt: "Electech technicians maintaining electrical, HVAC and plumbing systems",
+  },
 };
 
 /** Why-choose panel on home — craftsmanship / delivery, not ELV racks */
