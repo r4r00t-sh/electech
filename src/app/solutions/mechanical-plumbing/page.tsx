@@ -9,7 +9,7 @@ export const metadata = pageMetadata({
   title: "HVAC, Plumbing, Pumps & Filtration Dubai | Electech",
   description:
     "HVAC, ventilation, drainage, water filtration, pumping systems and solar water heating.",
-  image: "/images/pages/mechanical-factory-floor.jpg",
+  image: "/images/pages/mechanical-plumbing-technician.jpg",
   path: "/solutions/mechanical-plumbing",
   absoluteTitle: true,
 });

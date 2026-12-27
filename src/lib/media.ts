@@ -508,9 +508,9 @@ export const serviceHeroImages: Record<string, MediaRef> = {
     objectPosition: "center center",
   },
   "mechanical-plumbing": {
-    src: "/images/pages/mechanical-factory-floor.jpg",
-    alt: "Industrial pipework, valves and gauges on a plant wall.",
-    objectPosition: "center 40%",
+    src: "/images/pages/mechanical-plumbing-technician.jpg",
+    alt: "Electech technician inspecting HVAC plant, ductwork and booster pumps",
+    objectPosition: "center center",
   },
   "hvac-installation": {
     src: "/images/pages/hvac-equipment-detail.jpg",
@@ -523,9 +523,9 @@ export const serviceHeroImages: Record<string, MediaRef> = {
     objectPosition: "center center",
   },
   electrical: {
-    src: "/images/pages/electrical-power-infrastructure.jpg",
-    alt: "Industrial electrical control room with switchgear panels.",
-    objectPosition: "left center",
+    src: "/images/pages/electrical-switchgear-technician.jpg",
+    alt: "Electech technician inspecting electrical switchgear panels",
+    objectPosition: "center center",
   },
   "electrical-installation": {
     src: "/images/pages/electrical-installation-work.jpg",
@@ -543,9 +543,9 @@ export const serviceHeroImages: Record<string, MediaRef> = {
     objectPosition: "center right",
   },
   "fire-protection": {
-    src: "/images/pages/fire-services-corridor.jpg",
-    alt: "Red fire-sprinkler zone risers and valve manifold on a building exterior.",
-    objectPosition: "center 45%",
+    src: "/images/pages/fire-protection-technician.jpg",
+    alt: "Electech technician inspecting red fire-protection pipework and valves",
+    objectPosition: "center center",
   },
   "fire-fighting-fire-alarm-installation": {
     src: "/images/pages/fire-control-panels.jpg",
@@ -558,9 +558,9 @@ export const serviceHeroImages: Record<string, MediaRef> = {
     objectPosition: "center center",
   },
   maintenance: {
-    src: "/images/pages/maintenance-workshop.jpg",
-    alt: "Technician servicing a rooftop air-conditioning unit.",
-    objectPosition: "center right",
+    src: "/images/pages/maintenance-technician.jpg",
+    alt: "Electech technicians maintaining electrical, HVAC and plumbing systems",
+    objectPosition: "center center",
   },
 };
 
