@@ -316,11 +316,11 @@ export const homeBuildingIntelligenceImage: MediaRef = {
   objectPosition: "center right",
 };
 
-/** Why-choose panel on home — craftsmanship / delivery, not ELV racks */
+/** Why-choose panel on home — coordinated mechanical, electrical and fire services */
 export const homeWhyImage: MediaRef = {
-  ...works.commercialOffice,
-  alt: "Electech commercial office MEP installation with ceiling services",
-  objectPosition: "center center",
+  src: "/images/responsive/cards/ceiling-mep-card.webp",
+  alt: "Coordinated ceiling services with ductwork, chilled-water pipework, fire sprinkler lines, cable tray and lighting above a finished office",
+  objectPosition: "40% 40%",
 };
 
 /**

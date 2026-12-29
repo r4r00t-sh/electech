@@ -109,6 +109,70 @@ All works are coordinated with the Main Contractor's approved designs, client sp
     featured: true,
     published: true,
   },
+  {
+    title: "Al Zahiya – Private Villa",
+    slug: "al-zahiya-private-villa",
+    subtitle: "Premium Residential Refurbishment | Sharjah, UAE",
+    heroImage: "/images/projects/al-zahiya-villa/01-villa-exterior.jpg",
+    heroAlt: "Exterior of the refurbished private villa in Al Zahiya, Sharjah",
+    hasVerifiedPhoto: true,
+    primaryBucket: "mep",
+    secondaryBuckets: ["electrical", "mechanical-plumbing"],
+    location: "Sharjah, UAE",
+    sector: "Residential Villas",
+    scope:
+      "Comprehensive MEP refurbishment covering electrical rewiring, lighting, HVAC upgrades, plumbing, drainage and sanitaryware, followed by testing and commissioning.",
+    status: "Completed.",
+    metaDescription:
+      "Electech delivered MEP refurbishment for a private villa in Al Zahiya, Sharjah: electrical rewiring, lighting, HVAC, plumbing, drainage and sanitaryware.",
+    summary:
+      "Electech delivered comprehensive MEP refurbishment works for this private villa in Al Zahiya, seamlessly integrating modern building services with refined interiors and outdoor living spaces.",
+    body: `Electech delivered comprehensive MEP refurbishment works for this private villa in Al Zahiya, seamlessly integrating modern building services with refined interiors and outdoor living spaces.
+
+The project encompassed electrical rewiring, architectural and decorative lighting installations, HVAC grille and diffuser upgrades, plumbing and drainage refurbishment, premium sanitaryware installations, outdoor gazebo air-conditioning and rainwater drainage works, followed by complete testing and commissioning.
+
+The completed project reflects Electech’s commitment to technical excellence, multidisciplinary coordination and quality craftsmanship, enhancing everyday comfort, functionality and the overall residential experience.`,
+    gallery: [
+      {
+        src: "/images/projects/al-zahiya-villa/01-villa-exterior.jpg",
+        alt: "Exterior of the refurbished private villa in Al Zahiya, Sharjah",
+      },
+      {
+        src: "/images/projects/al-zahiya-villa/02-interior-chandelier.jpg",
+        alt: "Villa interior with a statement chandelier above the dining table",
+      },
+      {
+        src: "/images/projects/al-zahiya-villa/03-living-room.jpg",
+        alt: "Living room with recessed ceiling lighting and an air-conditioning grille",
+      },
+      {
+        src: "/images/projects/al-zahiya-villa/04-bathroom.jpg",
+        alt: "Refurbished bathrooms with backlit mirrors and premium sanitaryware",
+      },
+      {
+        src: "/images/projects/al-zahiya-villa/05-garden-pavilion.jpg",
+        alt: "Outdoor garden pavilion with an air-conditioning unit beside it",
+      },
+      {
+        src: "/images/projects/al-zahiya-villa/06-dining-area-1.jpg",
+        alt: "Dining area with decorative lighting and a timber feature wall",
+      },
+      {
+        src: "/images/projects/al-zahiya-villa/07-dining-area-2.jpg",
+        alt: "Dining area showing the chandelier, downlights and ceiling air grille",
+      },
+      {
+        src: "/images/projects/al-zahiya-villa/08-dining-area-3.jpg",
+        alt: "Wide view of the dining area with the lights on",
+      },
+      {
+        src: "/images/projects/al-zahiya-villa/09-kitchen.jpg",
+        alt: "Kitchen with under-cabinet and recessed lighting",
+      },
+    ],
+    featured: false,
+    published: true,
+  },
 
   // --- Template for upcoming commercial-office projects (sector: "Commercial Offices") ---
   // {

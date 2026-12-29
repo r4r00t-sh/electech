@@ -17,6 +17,8 @@ import {
   homeWhyImage,
 } from "@/lib/media";
 import { HeroVideo } from "@/components/home/HeroVideo";
+import { ProjectGallery } from "@/components/home/ProjectGallery";
+import { getProjectGallery } from "@/lib/project-gallery";
 import { siteConfig } from "@/content/site";
 import { aboutContent } from "@/content/about";
 import { getFeaturedStories } from "@/content/stories";
@@ -250,6 +252,8 @@ export default function HomePage() {
         </div>
       </Section>
 
+      <ProjectGallery {...getProjectGallery()} />
+
       <ClientLogoStrip />
 
       {testimonials.length ? (
@@ -259,7 +263,7 @@ export default function HomePage() {
       <section className="bg-mist">
         <div className="grid lg:grid-cols-2">
           <div className="relative min-h-[320px] lg:min-h-[max(520px,36vw)]">
-            <PhotoMedia image={homeWhyImage} sizes="50vw" />
+            <PhotoMedia image={homeWhyImage} sizes="100vw" />
           </div>
           <div className="section-pad px-[clamp(16px,4vw,64px)]">
             <h2 className="text-[2.5rem] font-bold text-navy md:text-[2.75rem]">

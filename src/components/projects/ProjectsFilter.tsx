@@ -11,6 +11,7 @@ import {
   type ProjectSectorId,
 } from "@/lib/project-sectors";
 import { PhotoMedia } from "@/components/ui/PhotoMedia";
+import { ProjectSlider } from "@/components/projects/ProjectSlider";
 import { cn } from "@/lib/utils";
 
 export function ProjectsFilter({
@@ -108,18 +109,28 @@ export function ProjectsFilter({
               key={story.slug}
               className="mb-6 break-inside-avoid overflow-hidden rounded-md border border-navy/10 bg-white"
             >
+              {story.gallery.length ? (
+                <ProjectSlider
+                  photos={story.gallery}
+                  label={story.title}
+                  href={`/projects/${story.slug}`}
+                  compact
+                />
+              ) : null}
               <Link href={`/projects/${story.slug}`} className="group block">
-                <div className="relative aspect-[4/3] overflow-hidden">
-                  <PhotoMedia
-                    image={image}
-                    sizes="(max-width: 768px) 100vw, 33vw"
-                    className={
-                      image.placeholder
-                        ? undefined
-                        : "transition duration-500 group-hover:scale-105"
-                    }
-                  />
-                </div>
+                {story.gallery.length ? null : (
+                  <div className="relative aspect-[4/3] overflow-hidden">
+                    <PhotoMedia
+                      image={image}
+                      sizes="(max-width: 768px) 100vw, 33vw"
+                      className={
+                        image.placeholder
+                          ? undefined
+                          : "transition duration-500 group-hover:scale-105"
+                      }
+                    />
+                  </div>
+                )}
                 <div className="p-5">
                   {story.sector ? (
                     <p className="text-[13px] font-semibold uppercase tracking-wide text-green">

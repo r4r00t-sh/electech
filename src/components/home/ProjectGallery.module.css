@@ -1,0 +1,173 @@
+.section {
+  --gallery-h: 180px;
+  --gallery-gap: 16px;
+}
+
+@media (min-width: 768px) {
+  .section {
+    --gallery-h: 280px;
+  }
+}
+
+.rows {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.row {
+  overflow: hidden;
+  overflow: clip;
+}
+
+.track {
+  display: flex;
+  width: max-content;
+  animation: gallery-scroll var(--duration-mobile) linear infinite;
+  will-change: transform;
+}
+
+@media (min-width: 768px) {
+  .track {
+    animation-duration: var(--duration-desktop);
+  }
+}
+
+.track[data-direction="right"] {
+  animation-direction: reverse;
+}
+
+.track[data-paused="true"] {
+  animation-play-state: paused;
+}
+
+@media (hover: hover) {
+  .row:hover .track {
+    animation-play-state: paused;
+  }
+}
+
+@keyframes gallery-scroll {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+/* Trailing padding keeps the spacing identical across the loop seam. */
+.group {
+  display: flex;
+  flex: none;
+  gap: var(--gallery-gap);
+  padding-right: var(--gallery-gap);
+}
+
+.item {
+  position: relative;
+  display: block;
+  flex: none;
+  height: var(--gallery-h);
+  width: calc(var(--gallery-h) * var(--ratio));
+  overflow: hidden;
+  border-radius: 6px;
+  background: var(--color-mist);
+  cursor: zoom-in;
+}
+
+.item:focus-visible {
+  outline: none;
+}
+
+.item:focus-visible::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 3px solid var(--color-green);
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 2px white;
+}
+
+.item img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: contain;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .row {
+    overflow-x: auto;
+    overflow-y: hidden;
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+    padding-bottom: 8px;
+  }
+
+  .track {
+    animation: none !important;
+    transform: none;
+    will-change: auto;
+    padding-left: var(--gallery-gap);
+  }
+
+  .clone,
+  .toggle {
+    display: none !important;
+  }
+}
+
+.dialog {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  background: #080a18;
+  color: white;
+}
+
+.dialog[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+.dialog::backdrop {
+  background: transparent;
+}
+
+.stage {
+  container-type: size;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 12px 16px;
+}
+
+@media (min-width: 768px) {
+  .stage {
+    margin: 0 80px 32px;
+  }
+}
+
+.full {
+  display: block;
+  flex: none;
+  width: min(100cqw, calc(100cqh * var(--ratio)));
+  height: auto;
+  max-width: none;
+  aspect-ratio: var(--ratio);
+  object-fit: contain;
+  background-size: 100% 100%;
+  border-radius: 6px;
+}
