@@ -17,7 +17,7 @@
     "height": 126
   },
   {
-    "name": "Mövenpick",
+    "name": "M\u00f6venpick",
     "slug": "movenpick",
     "logo": "/images/clients/client-movenpick.webp",
     "sector": "Hospitality",
@@ -65,7 +65,7 @@
   {
     "name": "Sofitel",
     "slug": "sofitel",
-    "logo": "/images/clients/client-sofitel.svg",
+    "logo": "/images/clients/client-sofitel-supplied.webp",
     "sector": "Hospitality",
     "sourceFile": "clients/client-sofitel-02.jpeg",
     "order": 5,
@@ -74,10 +74,11 @@
     "approved": true,
     "relationship": "unknown",
     "website": "https://sofitel.accor.com/",
-    "logoSource": "https://sofitel.accor.com/content/dam/brands/sof/global-marketing/brand-identity/logos/2601_mkt_0022.svg",
-    "logoType": "svg",
-    "width": 70,
-    "height": 40
+    "logoSource": "supplied:Sofitel.png",
+    "logoType": "raster",
+    "width": 800,
+    "height": 65,
+    "needsBetterLogo": false
   },
   {
     "name": "Dubai Mall",
@@ -98,7 +99,7 @@
   {
     "name": "Imdaad",
     "slug": "imdaad",
-    "logo": "/images/clients/client-imdaad.webp",
+    "logo": "/images/clients/client-imdaad-supplied.webp",
     "sector": "Facility Management",
     "sourceFile": "clients/client-imdaad-02.jpeg",
     "order": 7,
@@ -107,16 +108,16 @@
     "approved": true,
     "relationship": "unknown",
     "website": "https://www.imdaad.ae/",
-    "needsBetterLogo": true,
-    "logoSource": "https://www.imdaad.ae/images/Imdaad-logo.png",
+    "needsBetterLogo": false,
+    "logoSource": "supplied:02_Imdaad_4500x4500.png",
     "logoType": "raster",
-    "width": 244,
-    "height": 228
+    "width": 800,
+    "height": 800
   },
   {
     "name": "DAMAC",
     "slug": "damac",
-    "logo": "/images/clients/client-damac.jpg",
+    "logo": "/images/clients/client-damac-supplied.webp",
     "sector": "[CLIENT TO PROVIDE]",
     "sourceFile": "clients/client-damac-02.jpeg",
     "order": 8,
@@ -124,13 +125,16 @@
     "approved": true,
     "relationship": "unknown",
     "website": "https://www.damacproperties.com/",
-    "logoSource": "https://www.damacproperties.com/",
-    "needsBetterLogo": true
+    "logoSource": "supplied:DAMAC.jpeg",
+    "needsBetterLogo": false,
+    "logoType": "raster",
+    "width": 800,
+    "height": 112
   },
   {
     "name": "wasl properties",
     "slug": "wasl",
-    "logo": "/images/clients/client-wasl.jpg",
+    "logo": "/images/clients/client-wasl-supplied.webp",
     "sector": "[CLIENT TO PROVIDE]",
     "sourceFile": "clients/client-wasl-02.jpeg",
     "order": 9,
@@ -138,8 +142,11 @@
     "approved": true,
     "relationship": "unknown",
     "website": "https://www.wasl.ae/",
-    "logoSource": "https://www.wasl.ae/",
-    "needsBetterLogo": true
+    "logoSource": "supplied:Wasl.webp",
+    "needsBetterLogo": false,
+    "logoType": "raster",
+    "width": 800,
+    "height": 296
   },
   {
     "name": "A&T Group Interiors",
@@ -158,7 +165,7 @@
   {
     "name": "Nakheel",
     "slug": "nakheel",
-    "logo": "/images/clients/client-nakheel.svg",
+    "logo": "/images/clients/client-nakheel-supplied.webp",
     "sector": "[CLIENT TO PROVIDE]",
     "sourceFile": "clients/client-nakheel-02.jpeg",
     "order": 11,
@@ -166,15 +173,17 @@
     "approved": true,
     "relationship": "unknown",
     "website": "https://www.nakheel.com/",
-    "logoSource": "https://www.nakheel.com/images/nakheelcorporatelibraries/logos/nakheel-log.svg?sfvrsn=f5c04a69_1",
-    "logoType": "svg",
-    "width": 121,
-    "height": 21
+    "logoSource": "supplied:Nakheel.png",
+    "logoType": "raster",
+    "width": 800,
+    "height": 139,
+    "needsBetterLogo": false,
+    "lightLogo": false
   },
   {
     "name": "Amazon",
     "slug": "amazon",
-    "logo": "/images/clients/client-amazon.jpg",
+    "logo": "/images/clients/client-amazon-supplied.webp",
     "sector": "Commercial",
     "sourceFile": "clients/client-amazon-02.jpeg",
     "order": 12,
@@ -183,8 +192,11 @@
     "approved": true,
     "relationship": "unknown",
     "website": "https://www.amazon.ae/",
-    "needsBetterLogo": true,
-    "logoSource": "https://www.amazon.ae/"
+    "needsBetterLogo": false,
+    "logoSource": "supplied:Amazon.png",
+    "logoType": "raster",
+    "width": 800,
+    "height": 268
   },
   {
     "name": "Summertown Interiors",
@@ -205,7 +217,7 @@
   {
     "name": "Emaar",
     "slug": "emaar",
-    "logo": "/images/clients/client-emaar.jpg",
+    "logo": "/images/clients/client-emaar-supplied.webp",
     "sector": "[CLIENT TO PROVIDE]",
     "sourceFile": "clients/client-emaar-02.jpeg",
     "order": 14,
@@ -213,13 +225,16 @@
     "approved": true,
     "relationship": "unknown",
     "website": "https://www.emaar.com/",
-    "logoSource": "https://www.emaar.com/",
-    "needsBetterLogo": true
+    "logoSource": "supplied:Emaar.png",
+    "needsBetterLogo": false,
+    "logoType": "raster",
+    "width": 376,
+    "height": 88
   },
   {
     "name": "Multiline",
     "slug": "multiline",
-    "logo": "/images/clients/client-multiline.webp",
+    "logo": "/images/clients/client-multiline-supplied.webp",
     "sector": "Fit-out and Contractors",
     "sourceFile": "clients/client-multiline-02.jpeg",
     "order": 15,
@@ -227,11 +242,11 @@
     "approved": true,
     "relationship": "unknown",
     "website": "https://www.multiline.ae/",
-    "logoSource": "https://multiline.ae/wp-content/uploads/2020/10/header-logo-e1602676564869.png",
-    "needsBetterLogo": true,
+    "logoSource": "supplied:05_Multiline_native_242x50.png",
+    "needsBetterLogo": false,
     "logoType": "raster",
-    "width": 316,
-    "height": 70
+    "width": 242,
+    "height": 50
   },
   {
     "name": "VAA",
@@ -248,7 +263,7 @@
   {
     "name": "Al Barari",
     "slug": "al-barari",
-    "logo": "/images/clients/client-al-barari.webp",
+    "logo": "/images/clients/client-al-barari-supplied.webp",
     "sector": "Residential",
     "sourceFile": "clients/client-al-barari-02.jpeg",
     "order": 17,
@@ -256,15 +271,16 @@
     "approved": true,
     "relationship": "unknown",
     "website": "https://www.albarari.com/",
-    "logoSource": "https://static.wixstatic.com/media/95d3dc_5730414b648b46e7825a247b9a9139f3~mv2.png",
+    "logoSource": "supplied:Al_Barari.png",
     "logoType": "raster",
     "width": 800,
-    "height": 908
+    "height": 584,
+    "needsBetterLogo": false
   },
   {
     "name": "Arco Interiors",
     "slug": "arco",
-    "logo": "/images/clients/client-arco.webp",
+    "logo": "/images/clients/client-arco-supplied.webp",
     "sector": "Fit-out and Contractors",
     "sourceFile": "clients/client-arco-02.jpeg",
     "order": 18,
@@ -272,16 +288,16 @@
     "approved": true,
     "relationship": "unknown",
     "website": "https://www.arcointeriors.com/",
-    "logoSource": "https://arcointeriors.com/wp-content/uploads/2019/11/logo-arcointeriors.png",
+    "logoSource": "supplied:04_ARCO_2015_profile.png",
     "logoType": "raster",
-    "width": 250,
-    "height": 80,
-    "needsBetterLogo": true
+    "width": 800,
+    "height": 355,
+    "needsBetterLogo": false
   },
   {
     "name": "Etisalat",
     "slug": "etisalat",
-    "logo": "/images/clients/client-etisalat.svg",
+    "logo": "/images/clients/client-etisalat-supplied.webp",
     "sector": "Commercial",
     "sourceFile": "clients/client-etisalat-02.jpeg",
     "order": 19,
@@ -290,15 +306,16 @@
     "approved": true,
     "relationship": "unknown",
     "website": "https://www.eand.com/",
-    "logoSource": "https://www.eand.com/content/dam/eand/logo/etisalat-logo-ver-red-en-1912x536.svg",
-    "logoType": "svg",
-    "width": 137,
-    "height": 50
+    "logoSource": "supplied:Etisalat.png",
+    "logoType": "raster",
+    "width": 800,
+    "height": 180,
+    "needsBetterLogo": false
   },
   {
     "name": "Dubai Hills Estate",
     "slug": "dubai-hills",
-    "logo": "/images/clients/client-dubai-hills.jpg",
+    "logo": "/images/clients/client-dubai-hills-supplied.webp",
     "sector": "Residential",
     "sourceFile": "clients/client-dubai-hills-02.jpeg",
     "order": 20,
@@ -306,13 +323,16 @@
     "approved": true,
     "relationship": "unknown",
     "website": "https://www.dubaihillsestate.com/",
-    "logoSource": "https://www.dubaihillsestate.com/",
-    "needsBetterLogo": true
+    "logoSource": "supplied:07_Dubai_Hills_Estate_brochure.png",
+    "needsBetterLogo": false,
+    "logoType": "raster",
+    "width": 353,
+    "height": 92
   },
   {
     "name": "Ibn Battuta Mall",
     "slug": "ibn-battuta",
-    "logo": "/images/clients/client-ibn-battuta.jpg",
+    "logo": "/images/clients/client-ibn-battuta-supplied.webp",
     "sector": "Retail",
     "sourceFile": "clients/client-ibn-battuta-02.jpeg",
     "order": 21,
@@ -320,8 +340,11 @@
     "approved": true,
     "relationship": "unknown",
     "website": "https://www.ibnbattuta.ae/",
-    "needsBetterLogo": true,
-    "logoSource": "https://www.ibnbattuta.ae/"
+    "needsBetterLogo": false,
+    "logoSource": "supplied:1559129886.webp",
+    "logoType": "raster",
+    "width": 330,
+    "height": 150
   },
   {
     "name": "KG Interiors",
@@ -338,7 +361,7 @@
   {
     "name": "Liva Insurance",
     "slug": "liva",
-    "logo": "/images/clients/client-liva.jpg",
+    "logo": "/images/clients/client-liva-supplied.webp",
     "sector": "Commercial",
     "sourceFile": "clients/client-liva-02.jpeg",
     "order": 23,
@@ -346,13 +369,16 @@
     "approved": true,
     "relationship": "unknown",
     "website": "https://www.livainsurance.ae/",
-    "logoSource": "https://www.livainsurance.ae/",
-    "needsBetterLogo": true
+    "logoSource": "supplied:Liva_Insurance.jpeg",
+    "needsBetterLogo": false,
+    "logoType": "raster",
+    "width": 800,
+    "height": 589
   },
   {
     "name": "JLL",
     "slug": "jll",
-    "logo": "/images/clients/client-jll.jpg",
+    "logo": "/images/clients/client-jll-supplied.webp",
     "sector": "Commercial",
     "sourceFile": "clients/client-jll-02.jpeg",
     "order": 24,
@@ -360,25 +386,32 @@
     "approved": true,
     "relationship": "unknown",
     "website": "https://www.jll.com/",
-    "needsBetterLogo": true,
-    "logoSource": "https://www.jll.com/"
+    "needsBetterLogo": false,
+    "logoSource": "supplied:10_JLL_official.png",
+    "logoType": "raster",
+    "width": 800,
+    "height": 356
   },
   {
     "name": "Visualize Interior Decorations LLC",
     "slug": "visualize",
-    "logo": "/images/clients/client-visualize.jpg",
+    "logo": "/images/clients/client-visualize-supplied.webp",
     "sector": "Fit-out and Contractors",
     "sourceFile": "clients/client-visualize-02.jpeg",
     "order": 25,
     "featured": false,
     "approved": true,
     "relationship": "unknown",
-    "needsBetterLogo": true
+    "needsBetterLogo": false,
+    "logoType": "raster",
+    "width": 800,
+    "height": 191,
+    "logoSource": "supplied:11_Visualize_official.png"
   },
   {
     "name": "Axis Communications",
     "slug": "axis",
-    "logo": "/images/clients/client-axis.webp",
+    "logo": "/images/clients/client-axis-supplied.webp",
     "sector": "Commercial",
     "sourceFile": "clients/client-axis-02.jpeg",
     "order": 26,
@@ -386,16 +419,16 @@
     "approved": true,
     "relationship": "unknown",
     "website": "https://www.axis.com/",
-    "logoSource": "https://www.axis.com/themes/custom/axiscom/logo.png",
-    "needsBetterLogo": true,
+    "logoSource": "supplied:09_Axis_official_vector_render.png",
+    "needsBetterLogo": false,
     "logoType": "raster",
-    "width": 130,
-    "height": 47
+    "width": 800,
+    "height": 296
   },
   {
     "name": "Emirates National Facilities Management",
     "slug": "enfm",
-    "logo": "/images/clients/client-enfm.jpg",
+    "logo": "/images/clients/client-enfm-supplied.webp",
     "sector": "Facility Management",
     "sourceFile": "clients/client-enfm-02.jpeg",
     "order": 27,
@@ -403,13 +436,16 @@
     "approved": true,
     "relationship": "unknown",
     "website": "https://www.enfm.ae/",
-    "needsBetterLogo": true,
-    "logoSource": "https://www.enfm.ae/"
+    "needsBetterLogo": false,
+    "logoSource": "supplied:Emirates_National_Facilities_Management.jpeg",
+    "logoType": "raster",
+    "width": 800,
+    "height": 291
   },
   {
     "name": "Real Image",
     "slug": "real-image",
-    "logo": "/images/clients/client-real-image.jpg",
+    "logo": "/images/clients/client-real-image-supplied.webp",
     "sector": "Commercial",
     "sourceFile": "clients/client-real-image-02.jpeg",
     "order": 28,
@@ -417,12 +453,16 @@
     "storySlug": "mep-works-real-image-headquarters",
     "approved": true,
     "relationship": "unknown",
-    "needsBetterLogo": true
+    "needsBetterLogo": false,
+    "logoType": "raster",
+    "width": 800,
+    "height": 716,
+    "logoSource": "supplied:Real_Image.jpeg"
   },
   {
     "name": "Ascentia",
     "slug": "ascentia",
-    "logo": "/images/clients/client-ascentia.jpg",
+    "logo": "/images/clients/client-ascentia-supplied.webp",
     "sector": "Commercial",
     "sourceFile": "clients/client-ascentia-02.jpeg",
     "order": 29,
@@ -430,12 +470,16 @@
     "storySlug": "mep-works-ascentia-office",
     "approved": true,
     "relationship": "unknown",
-    "needsBetterLogo": true
+    "needsBetterLogo": false,
+    "logoType": "raster",
+    "width": 800,
+    "height": 206,
+    "logoSource": "supplied:Ascentia.jpeg"
   },
   {
     "name": "Grand Hyatt",
     "slug": "grand-hyatt",
-    "logo": "/images/clients/client-grand-hyatt.jpg",
+    "logo": "/images/clients/client-grand-hyatt-supplied.webp",
     "sector": "Hospitality",
     "sourceFile": "clients/client-grand-hyatt-02.jpeg",
     "order": 30,
@@ -443,13 +487,16 @@
     "approved": true,
     "relationship": "unknown",
     "website": "https://www.hyatt.com/",
-    "needsBetterLogo": true,
-    "logoSource": "https://www.hyatt.com/"
+    "needsBetterLogo": false,
+    "logoSource": "supplied:Grand_Hyatt.jpeg",
+    "logoType": "raster",
+    "width": 800,
+    "height": 198
   },
   {
     "name": "Barr + Wray",
     "slug": "barr-wray",
-    "logo": "/images/clients/client-barr-wray.svg",
+    "logo": "/images/clients/client-barr-wray-supplied.webp",
     "sector": "[CLIENT TO PROVIDE]",
     "sourceFile": "clients/client-barr-wray-02.jpeg",
     "order": 31,
@@ -457,52 +504,65 @@
     "approved": true,
     "relationship": "unknown",
     "website": "https://www.barrandwray.com/",
-    "logoSource": "https://barrandwray.com/wp-content/uploads/sites/3/2025/07/barr-wray-logo-white.svg",
-    "logoType": "svg",
-    "width": 180,
-    "height": 22,
-    "lightLogo": true
+    "logoSource": "supplied:12_Barr_and_Wray_brochure.png",
+    "logoType": "raster",
+    "width": 582,
+    "height": 81,
+    "lightLogo": false,
+    "needsBetterLogo": false
   },
   {
     "name": "AEW Technik",
     "slug": "aew-technik",
-    "logo": "/images/clients/client-aew-technik.jpg",
+    "logo": "/images/clients/client-aew-technik-supplied.webp",
     "sector": "[CLIENT TO PROVIDE]",
     "sourceFile": "clients/client-aew-technik-02.jpeg",
     "order": 32,
     "featured": false,
     "approved": true,
     "relationship": "unknown",
-    "needsBetterLogo": true
+    "needsBetterLogo": false,
+    "logoType": "raster",
+    "width": 248,
+    "height": 128,
+    "logoSource": "supplied:13_AEW_Technik_official_header.png"
   },
   {
     "name": "Royal Classic Contracting",
     "slug": "royal-classic",
-    "logo": "/images/clients/client-royal-classic.jpg",
+    "logo": "/images/clients/client-royal-classic-supplied.webp",
     "sector": "Fit-out and Contractors",
     "sourceFile": "clients/client-royal-classic-02.jpeg",
     "order": 33,
     "featured": false,
     "approved": true,
     "relationship": "unknown",
-    "needsBetterLogo": true
+    "needsBetterLogo": false,
+    "logoType": "raster",
+    "width": 800,
+    "height": 233,
+    "logoSource": "supplied:14_Royal_Classic_profile_vector_render.png"
   },
   {
     "name": "CRI",
     "slug": "cri",
-    "logo": "/images/clients/client-cri.jpg",
+    "logo": "/images/clients/client-cri-supplied.webp",
     "sector": "[CLIENT TO PROVIDE]",
     "sourceFile": "clients/client-cri-02.jpeg",
     "order": 34,
     "featured": false,
     "approved": true,
     "relationship": "unknown",
-    "needsBetterLogo": true
+    "needsBetterLogo": false,
+    "logoType": "raster",
+    "width": 800,
+    "height": 479,
+    "logoSource": "supplied:CRI_Insurance.jpeg"
   },
   {
     "name": "Kalandoor Group",
     "slug": "kalandoor",
-    "logo": "/images/clients/client-kalandoor.jpg",
+    "logo": "/images/clients/client-kalandoor-supplied.webp",
     "sector": "Fit-out and Contractors",
     "sourceFile": "clients/client-kalandoor-03.jpeg",
     "order": 35,
@@ -510,25 +570,32 @@
     "approved": true,
     "relationship": "unknown",
     "website": "https://www.kalandoor.com/",
-    "logoSource": "https://www.kalandoor.com/",
-    "needsBetterLogo": true
+    "logoSource": "supplied:Kalandoor.png",
+    "needsBetterLogo": false,
+    "logoType": "raster",
+    "width": 800,
+    "height": 199
   },
   {
     "name": "Vogo Grand Hotel",
     "slug": "vogo-grand",
-    "logo": "/images/clients/client-vogo-grand.jpg",
+    "logo": "/images/clients/client-vogo-grand-supplied.webp",
     "sector": "Hospitality",
     "sourceFile": "clients/client-vogo-grand-02.jpeg",
     "order": 36,
     "featured": false,
     "approved": true,
     "relationship": "unknown",
-    "needsBetterLogo": true
+    "needsBetterLogo": false,
+    "logoType": "raster",
+    "width": 800,
+    "height": 306,
+    "logoSource": "supplied:VOGO.png"
   },
   {
     "name": "MEBS Facility Services",
     "slug": "mebs",
-    "logo": "/images/clients/client-mebs.jpg",
+    "logo": "/images/clients/client-mebs-supplied.webp",
     "sector": "Facility Management",
     "sourceFile": "clients/client-mebs-02.jpeg",
     "order": 37,
@@ -536,13 +603,16 @@
     "approved": true,
     "relationship": "unknown",
     "website": "https://www.mebs.ae/",
-    "needsBetterLogo": true,
-    "logoSource": "https://www.mebs.ae/"
+    "needsBetterLogo": false,
+    "logoSource": "supplied:MEBS.png",
+    "logoType": "raster",
+    "width": 300,
+    "height": 280
   },
   {
     "name": "Marriott",
     "slug": "marriott",
-    "logo": "/images/clients/client-marriott.jpg",
+    "logo": "/images/clients/client-marriott-supplied.webp",
     "sector": "Hospitality",
     "sourceFile": "clients/client-marriott-02.jpeg",
     "order": 38,
@@ -550,13 +620,16 @@
     "approved": true,
     "relationship": "unknown",
     "website": "https://www.marriott.com/",
-    "needsBetterLogo": true,
-    "logoSource": "https://www.marriott.com/"
+    "needsBetterLogo": false,
+    "logoSource": "supplied:Marriott.jpeg",
+    "logoType": "raster",
+    "width": 800,
+    "height": 170
   },
   {
     "name": "The Ritz-Carlton",
     "slug": "ritz-carlton",
-    "logo": "/images/clients/client-ritz-carlton.webp",
+    "logo": "/images/clients/client-ritz-carlton-supplied.webp",
     "sector": "Hospitality",
     "sourceFile": "clients/client-ritz-carlton-02.jpeg",
     "order": 39,
@@ -564,9 +637,10 @@
     "approved": true,
     "relationship": "unknown",
     "website": "https://www.ritzcarlton.com/",
-    "logoSource": "https://www.ritzcarlton.com/",
+    "logoSource": "supplied:Ritz_Carlton.jpeg",
     "logoType": "raster",
-    "width": 400,
-    "height": 267
+    "width": 800,
+    "height": 320,
+    "needsBetterLogo": false
   }
 ]

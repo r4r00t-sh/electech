@@ -5,14 +5,18 @@ import { Section, SectionHeading } from "@/components/ui/Section";
 import { PhotoMedia } from "@/components/ui/PhotoMedia";
 import { CtaBanner } from "@/components/widgets/CtaBanner";
 import { BUCKETS } from "@/lib/buckets";
-import { homeBucketImages, pageHeroes } from "@/lib/media";
+import {
+  homeBucketImages,
+  homeBuildingIntelligenceImage,
+  pageHeroes,
+} from "@/lib/media";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
   title: "Our Solutions",
   description:
     "MEP, mechanical and plumbing, electrical, fire protection support and maintenance services from Electech in Dubai.",
-  image: "/images/pages/mep-industrial-systems.jpg",
+  image: "/images/responsive/pc/ceiling-mep-hero.webp",
   path: "/solutions",
 });
 
@@ -58,7 +62,7 @@ export default function SolutionsLandingPage() {
           >
             <div className="relative aspect-[16/10] md:aspect-[4/3] md:min-h-[140px]">
               <PhotoMedia
-                image={pageHeroes.buildingIntelligence}
+                image={homeBuildingIntelligenceImage}
                 sizes="(max-width: 768px) 100vw, 200px"
                 className="transition duration-500 group-hover:scale-105"
               />

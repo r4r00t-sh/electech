@@ -9,7 +9,7 @@ export const metadata = pageMetadata({
   title: "HVAC Installation Dubai",
   description:
     "Electech provides HVAC and ventilation installation and maintenance for commercial and residential properties in Dubai.",
-  image: "/images/pages/hvac-equipment-detail.jpg",
+  image: "/images/responsive/pc/hvac-hero.webp",
   path: "/solutions/mechanical-plumbing/hvac-installation",
 });
 

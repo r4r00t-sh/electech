@@ -52,6 +52,30 @@ export function PhotoMedia({
     );
   }
 
+  if (image.sources) {
+    return (
+      <picture className="absolute inset-0 block h-full w-full">
+        <source media="(max-width: 767px)" srcSet={image.sources.mobile} />
+        <source media="(max-width: 1439px)" srcSet={image.sources.laptop} />
+        <img
+          src={image.sources.desktop}
+          alt={image.alt}
+          className={cn(
+            "hero-crop h-full w-full object-cover",
+            className,
+          )}
+          style={{
+            ["--hero-pos" as string]: image.objectPosition ?? "62% center",
+            ["--hero-pos-mobile" as string]:
+              image.mobileObjectPosition ?? "68% center",
+          }}
+          decoding={priority ? "sync" : "async"}
+          fetchPriority={priority ? "high" : "auto"}
+        />
+      </picture>
+    );
+  }
+
   if (fill) {
     return (
       <Image

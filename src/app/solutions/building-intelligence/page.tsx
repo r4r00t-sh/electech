@@ -21,7 +21,7 @@ export const metadata = pageMetadata({
   title: "Building Intelligence | Electech Dubai",
   description:
     "Intelligent building solutions from Electech — smart homes, BMS, energy, water, security, HVAC wellbeing and predictive maintenance in the UAE.",
-  image: "/images/pages/building-intelligence-cover.jpg",
+  image: "/images/responsive/pc/building-intelligence-hero.webp",
   path: "/solutions/building-intelligence",
   absoluteTitle: true,
 });

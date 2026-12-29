@@ -10,7 +10,7 @@ export const metadata = pageMetadata({
   title: "Who We Are | Electech MEP Dubai",
   description:
     "Electech provides MEP installation, modification and maintenance across residential, commercial, retail and hospitality environments.",
-  image: "/images/pages/electrical-installation-work.jpg",
+  image: "/images/responsive/pc/who-we-are-hero.webp",
   path: "/about/who-we-are",
   absoluteTitle: true,
 });

@@ -9,7 +9,7 @@ export const metadata = pageMetadata({
   title: "MEP Services Dubai | Electech",
   description:
     "Coordinated mechanical, electrical and plumbing installations, upgrades and maintenance.",
-  image: "/images/pages/mep-industrial-systems.jpg",
+  image: "/images/responsive/pc/integrated-mep-hero.webp",
   path: "/solutions/mep",
   absoluteTitle: true,
 });

@@ -140,6 +140,16 @@ body {
   background: var(--photo-scrim-left);
 }
 
+.hero-crop {
+  object-position: var(--hero-pos-mobile, 68% center);
+}
+
+@media (min-width: 768px) {
+  .hero-crop {
+    object-position: var(--hero-pos, 62% center);
+  }
+}
+
 .prose-mep {
   max-width: 70ch;
   color: var(--color-slate-dark);

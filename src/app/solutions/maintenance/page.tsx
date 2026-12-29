@@ -9,7 +9,7 @@ export const metadata = pageMetadata({
   title: "MEP Maintenance & AMC Dubai | Electech",
   description:
     "Preventive and corrective MEP maintenance for villas, offices and commercial properties.",
-  image: "/images/pages/maintenance-technician.jpg",
+  image: "/images/responsive/pc/maintenance-hero.webp",
   path: "/solutions/maintenance",
   absoluteTitle: true,
 });

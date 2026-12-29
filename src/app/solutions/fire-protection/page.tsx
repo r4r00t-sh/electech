@@ -9,7 +9,7 @@ export const metadata = pageMetadata({
   title: "Fire Alarm & Firefighting Installation Support | Electech",
   description:
     "Preliminary fire alarm and firefighting installation support with approved specialists.",
-  image: "/images/pages/fire-protection-technician.jpg",
+  image: "/images/responsive/pc/fire-protection-hero.webp",
   path: "/solutions/fire-protection",
   absoluteTitle: true,
 });

@@ -9,7 +9,7 @@ export const metadata = pageMetadata({
   title: "Electrical & Lighting Contractor Dubai | Electech",
   description:
     "Power distribution, lighting, DB modifications, EV provisions and ELV containment.",
-  image: "/images/pages/electrical-switchgear-technician.jpg",
+  image: "/images/responsive/pc/electrical-hero.webp",
   path: "/solutions/electrical",
   absoluteTitle: true,
 });

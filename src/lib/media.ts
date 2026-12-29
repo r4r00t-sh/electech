@@ -23,7 +23,33 @@ export type MediaRef = {
   placeholder?: boolean;
   bucket?: BucketId;
   objectPosition?: string;
+  mobileObjectPosition?: string;
+  /** Device crops for ultra-wide heroes. `src` is the desktop fallback. */
+  sources?: {
+    mobile: string;
+    laptop: string;
+    desktop: string;
+  };
 };
+
+function responsiveHero(
+  slug: string,
+  alt: string,
+  objectPosition = "62% center",
+  mobileObjectPosition = "68% center",
+): MediaRef {
+  return {
+    src: `/images/responsive/pc/${slug}.webp`,
+    alt,
+    objectPosition,
+    mobileObjectPosition,
+    sources: {
+      mobile: `/images/responsive/mobile/${slug}.webp`,
+      laptop: `/images/responsive/laptop/${slug}.webp`,
+      desktop: `/images/responsive/pc/${slug}.webp`,
+    },
+  };
+}
 
 /** Topic photography — all sourced from /images/pages (new site library). */
 export const media = {
@@ -192,42 +218,41 @@ export const pageHeroes = {
     alt: "Modern geometric building exterior with glass and white cladding.",
     objectPosition: "center right",
   },
-  whoWeAre: {
-    src: "/images/pages/electrical-installation-work.jpg",
-    alt: "Organised electrical distribution board and installation work.",
-    objectPosition: "center center",
-  },
+  whoWeAre: responsiveHero(
+    "who-we-are-hero",
+    "Electech engineers inspecting ceiling services in a Dubai office.",
+  ),
   vision: {
     src: "/images/pages/vision-site-plans.jpg",
     alt: "Engineer drafting plans with an architect’s scale on a desk.",
     objectPosition: "left center",
   },
-  whyChoose: {
-    src: "/images/pages/why-choose-us-cover.jpg",
-    alt: "Project team reviewing MEP drawings and a ceiling-services model in a Dubai office.",
-    objectPosition: "32% center",
-  },
+  whyChoose: responsiveHero(
+    "why-choose-us-hero",
+    "Project team reviewing MEP drawings and a ceiling-services model in a Dubai office.",
+    "62% center",
+    "42% center",
+  ),
   certifications: {
     src: "/images/pages/certifications-documents.jpg",
     alt: "Professional reviewing documents and charts at a work desk.",
     objectPosition: "center center",
   },
-  solutions: {
-    src: "/images/pages/mep-industrial-systems.jpg",
-    alt: "Electech MEP installation — coordinated building-services infrastructure.",
-    objectPosition: "center center",
-  },
-  buildingIntelligence: {
-    src: "/images/pages/building-intelligence-cover.jpg",
-    alt: "Connected building lobby overlooking the Dubai skyline, with lighting, climate and monitoring controls.",
-    objectPosition: "58% center",
-  },
+  solutions: responsiveHero(
+    "ceiling-mep-hero",
+    "Coordinated ceiling services with ductwork, chilled-water pipework, cable tray and a cassette unit.",
+    "center center",
+    "center center",
+  ),
+  buildingIntelligence: responsiveHero(
+    "building-intelligence-hero",
+    "Connected building lobby overlooking the Dubai skyline, with lighting, climate and monitoring controls.",
+  ),
 
-  projects: {
-    src: "/images/pages/projects-work-cover.jpg",
-    alt: "Fitted office corridor with exposed ceiling services beside a villa with pool and landscape lighting.",
-    objectPosition: "62% center",
-  },
+  projects: responsiveHero(
+    "projects-hero",
+    "Fitted office with exposed ceiling services beside a villa with pool and landscape lighting.",
+  ),
   careers: {
     src: "/images/pages/who-we-are-construction.jpg",
     alt: "Construction and building-services site activity.",
@@ -262,32 +287,33 @@ export const pageHeroes = {
  */
 export const homeBucketImages: Record<BucketId, MediaRef> = {
   mep: {
-    src: "/images/pages/integrated-mep-technician.jpg",
-    alt: "Electech team reviewing coordinated MEP services beneath ceiling ductwork and pipework",
-    objectPosition: "center 42%",
+    src: "/images/responsive/cards/integrated-mep-card.webp",
+    alt: "Electech technicians installing ductwork, containment, pipework and electrical panels",
+    objectPosition: "center 38%",
   },
   "mechanical-plumbing": {
-    src: "/images/pages/mechanical-plumbing-technician.jpg",
-    alt: "Electech technician inspecting HVAC plant, ductwork and booster pumps",
+    src: "/images/responsive/cards/mechanical-plumbing-card.webp",
+    alt: "Electech technician inspecting an air-handling unit, ductwork and booster pumps",
   },
   electrical: {
-    src: "/images/pages/electrical-switchgear-technician.jpg",
+    src: "/images/responsive/cards/electrical-card.webp",
     alt: "Electech technician inspecting electrical switchgear panels",
   },
   "fire-protection": {
-    src: "/images/pages/fire-protection-technician.jpg",
+    src: "/images/responsive/cards/fire-protection-card.webp",
     alt: "Electech technician inspecting red fire-protection pipework and valves",
   },
   maintenance: {
-    src: "/images/pages/maintenance-technician.jpg",
+    src: "/images/responsive/cards/maintenance-card.webp",
     alt: "Electech technicians maintaining electrical, HVAC and plumbing systems",
   },
 };
 
 /** Homepage Building Intelligence card photo. */
 export const homeBuildingIntelligenceImage: MediaRef = {
-  src: "/images/pages/building-intelligence-control-panel.jpg",
+  src: "/images/responsive/cards/building-intelligence-card.webp",
   alt: "Smart home control panel being used in a villa living room overlooking the Dubai skyline",
+  objectPosition: "center right",
 };
 
 /** Why-choose panel on home — craftsmanship / delivery, not ELV racks */
@@ -512,31 +538,35 @@ export const storyOgImages: Record<string, string> = {
 };
 
 export const serviceHeroImages: Record<string, MediaRef> = {
-  mep: {
-    src: "/images/pages/mep-industrial-systems.jpg",
-    alt: "Industrial electrical switchgear corridor with coordinated building services.",
-    objectPosition: "center center",
-  },
-  "mechanical-plumbing": {
-    src: "/images/pages/mechanical-plumbing-technician.jpg",
-    alt: "Electech technician inspecting HVAC plant, ductwork and booster pumps",
-    objectPosition: "center center",
-  },
-  "hvac-installation": {
-    src: "/images/pages/hvac-equipment-detail.jpg",
-    alt: "Exposed ceiling HVAC ductwork and diffusers in a modern interior.",
-    objectPosition: "center 30%",
-  },
+  mep: responsiveHero(
+    "integrated-mep-hero",
+    "Electech technicians installing ductwork, containment, pipework and electrical panels.",
+    "center center",
+    "center center",
+  ),
+  "mechanical-plumbing": responsiveHero(
+    "mechanical-plumbing-hero",
+    "Electech technician inspecting an air-handling unit, ductwork and booster pumps.",
+    "center center",
+    "center center",
+  ),
+  "hvac-installation": responsiveHero(
+    "hvac-hero",
+    "Electech technician reviewing rooftop HVAC plant and supply ductwork.",
+    "center center",
+    "center center",
+  ),
   "plumbing-drainage-installation": {
     src: "/images/pages/plumbing-finished-bathroom.jpg",
     alt: "Finished bathroom with modern plumbing fixtures and ventilation.",
     objectPosition: "center center",
   },
-  electrical: {
-    src: "/images/pages/electrical-switchgear-technician.jpg",
-    alt: "Electech technician inspecting electrical switchgear panels",
-    objectPosition: "center center",
-  },
+  electrical: responsiveHero(
+    "electrical-hero",
+    "Electech technician inspecting electrical switchgear panels.",
+    "center center",
+    "center center",
+  ),
   "electrical-installation": {
     src: "/images/pages/electrical-installation-work.jpg",
     alt: "Organised circuit-breaker panel with colour-coded wiring.",
@@ -552,11 +582,12 @@ export const serviceHeroImages: Record<string, MediaRef> = {
     alt: "Photovoltaic solar array under a clear sky.",
     objectPosition: "center right",
   },
-  "fire-protection": {
-    src: "/images/pages/fire-protection-technician.jpg",
-    alt: "Electech technician inspecting red fire-protection pipework and valves",
-    objectPosition: "center center",
-  },
+  "fire-protection": responsiveHero(
+    "fire-protection-hero",
+    "Electech technician inspecting red fire-protection pipework and valves.",
+    "center center",
+    "center center",
+  ),
   "fire-fighting-fire-alarm-installation": {
     src: "/images/pages/fire-control-panels.jpg",
     alt: "Fire sprinkler riser with alarm bell, gauges and control valves.",
@@ -567,11 +598,10 @@ export const serviceHeroImages: Record<string, MediaRef> = {
     alt: "Open electrical switchboard showing cable pathways that require fire-stopping.",
     objectPosition: "center center",
   },
-  maintenance: {
-    src: "/images/pages/maintenance-technician.jpg",
-    alt: "Electech technicians maintaining electrical, HVAC and plumbing systems",
-    objectPosition: "center center",
-  },
+  maintenance: responsiveHero(
+    "maintenance-hero",
+    "Electech technician reviewing a maintenance visit with a villa owner beside the water plant.",
+  ),
 };
 
 export const blogImages: Record<string, MediaRef> = {

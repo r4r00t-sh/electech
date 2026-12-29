@@ -15,7 +15,7 @@ export const metadata = pageMetadata({
   title: "Electech MEP Projects | Dubai Villa & Commercial Works",
   description:
     "Explore Electech's completed and ongoing mechanical, electrical and plumbing project work.",
-  image: "/images/pages/projects-work-cover.jpg",
+  image: "/images/responsive/pc/projects-hero.webp",
   path: "/projects",
   absoluteTitle: true,
 });
