@@ -3,7 +3,7 @@ export const siteConfig = {
   legalName: "Electech Electromechanical Works LLC",
   tagline: "Engineering Confidence. Built on Trust.",
   taglineSupport:
-    "Mechanical • Electrical • Plumbing • Maintenance • Building Intelligence",
+    "Mechanical • Electrical • Plumbing\nBuilding Intelligence • Maintenance",
   description:
     "MEP installation, upgrades and maintenance in Dubai for villas, offices, retail and hospitality. Electech Electromechanical Works LLC — more than 14 years of UAE operations.",
   footerTagline: "Engineering Confidence. Built on Trust.",

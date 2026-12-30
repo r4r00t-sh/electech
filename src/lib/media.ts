@@ -398,10 +398,9 @@ export const storyImages: Record<string, MediaRef> = {
     objectPosition: "center center",
   },
   "damac-hills-villa-f307f": {
-    src: "/images/projects/villas/villa-f307f-exterior.jpg",
-    alt: "Modern villa exterior at dusk representing DAMAC Hills Villa F307F MEP renovation.",
-    caption: "Premium residential villa",
-    objectPosition: "center 40%",
+    src: "/images/projects/damac-hills-f307f/01.jpg",
+    alt: "Exterior of the refurbished private villa in Damac Hills, Dubai",
+    objectPosition: "center center",
   },
   "mep-works-amazon-ecommerce-office": {
     ...works.commercialOffice,
@@ -492,38 +491,6 @@ export const storyGalleryImages: Record<string, MediaRef[]> = {
       src: "/images/heroes/hero-02-electrical-installation.jpg",
       alt: "Technician installing an outdoor electrical enclosure.",
       caption: "On-site electrical installation",
-    },
-  ],
-  "damac-hills-villa-f307f": [
-    {
-      src: "/images/pages/hvac-equipment-detail.jpg",
-      alt: "Exposed HVAC ductwork and air diffusers.",
-      caption: "HVAC duct modifications",
-    },
-    {
-      src: "/images/services/hvac-installation.jpg",
-      alt: "Technician servicing an outdoor air-conditioning unit.",
-      caption: "AC equipment connections",
-    },
-    {
-      src: "/images/pages/electrical-installation-work.jpg",
-      alt: "Organised distribution-board wiring.",
-      caption: "Electrical and lighting circuits",
-    },
-    {
-      src: "/images/pages/plumbing-finished-bathroom.jpg",
-      alt: "Finished bathroom with modern sanitary fixtures.",
-      caption: "Sanitaryware and drainage",
-    },
-    {
-      src: "/images/pages/mechanical-factory-floor.jpg",
-      alt: "Mechanical pipework installation.",
-      caption: "Plumbing and pipework modifications",
-    },
-    {
-      src: "/images/pages/mep-industrial-systems.jpg",
-      alt: "Integrated electrical plant corridor.",
-      caption: "Coordinated MEP renovation services",
     },
   ],
 };

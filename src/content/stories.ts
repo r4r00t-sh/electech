@@ -3,7 +3,7 @@ import type { BucketId } from "@/lib/buckets";
 
 /**
  * Projects — final master (15 Nov 2026).
- * Published: three villa case studies (subject-matched stock heroes/galleries until Electech villa photos arrive).
+ * Published villa case studies. Al Zahiya and DAMAC Hills F307F use Electech project photos.
  * Commercial office projects: add with sector "Commercial Offices" in the same shape.
  * Legacy stories stay published:false (301 → /projects).
  */
@@ -78,34 +78,102 @@ The project was executed with careful coordination of architectural finishes, fo
     published: true,
   },
   {
-    title: "DAMAC Hills Villa F307F",
+    title: "F307F Damac Hills – Private Villa",
     slug: "damac-hills-villa-f307f",
-    subtitle: "Comprehensive MEP Renovation Works",
-    heroImage: "",
-    heroAlt: "DAMAC Hills Villa F307F MEP works",
-    hasVerifiedPhoto: false,
+    subtitle: "Premium Residential Refurbishment | Dubai, UAE",
+    heroImage: "/images/projects/damac-hills-f307f/01.jpg",
+    heroAlt: "Exterior of the refurbished private villa in Damac Hills, Dubai",
+    hasVerifiedPhoto: true,
     primaryBucket: "mep",
     secondaryBuckets: ["electrical", "mechanical-plumbing"],
-    location: "DAMAC Hills, Dubai",
+    location: "Dubai, UAE",
     sector: "Residential Villas",
     scope:
-      "Electech undertook MEP renovation and modification works to accommodate updated electrical, HVAC, plumbing and interior service requirements, coordinating with the main contractor's approved designs.",
-    status: "MEP handover completed.",
+      "Comprehensive MEP refurbishment covering electrical rewiring, lighting, HVAC, plumbing, sanitaryware, water filtration and rainwater works, followed by testing and commissioning.",
+    status: "Completed.",
     metaDescription:
-      "Electech completed MEP renovation works at DAMAC Hills Villa F307F: electrical, HVAC, plumbing and lighting coordinated with the main contractor's designs.",
+      "Electech delivered MEP refurbishment for a private villa in Damac Hills, Dubai: rewiring, lighting, HVAC, plumbing, sanitaryware and water filtration.",
     summary:
-      "Complete MEP renovation and modification works covering electrical and lighting systems, HVAC duct modifications, AC grilles and exhaust ventilation, plumbing, drainage, water filtration provisions, rainwater adjustments and sanitaryware installation. The scope includes the supply and installation of LED lighting, drivers, profiles, motion sensors, decorative fixtures and electrical provisions for smart home and client-selected equipment.",
-    body: `Complete MEP renovation and modification works covering electrical and lighting systems, HVAC duct modifications, AC grilles and exhaust ventilation, plumbing, drainage, water filtration provisions, rainwater adjustments and sanitaryware installation. The scope includes the supply and installation of LED lighting, drivers, profiles, motion sensors, decorative fixtures and electrical provisions for smart home and client-selected equipment.
+      "Electech delivered comprehensive MEP refurbishment works for this private villa in Damac Hills, seamlessly integrating modern building services throughout the residence.",
+    body: `Electech delivered comprehensive MEP refurbishment works for this private villa in Damac Hills, seamlessly integrating modern building services throughout the residence.
 
-All works are coordinated with the Main Contractor's approved designs, client specifications and site requirements, including coordination of electrical, plumbing and specialist service provisions with the villa's architectural and interior requirements.`,
-    highlights: [
-      "Lighting systems, LED drivers/profiles, motion sensors and decorative fixtures.",
-      "HVAC duct modifications, AC grilles and exhaust ventilation.",
-      "Plumbing, drainage, rainwater adjustments and sanitaryware.",
-      "Smart-home and client-equipment power provisions.",
-      "Water filtration provisions.",
+The scope encompassed electrical rewiring, architectural and decorative lighting, spiral staircase lighting, chandelier and joinery LED installations, lighting sensors, DB dressing, data containment, and kitchen equipment installations. Mechanical and plumbing works included HVAC upgrades, toilet exhaust systems, steam room system installation, plumbing and drainage refurbishment, premium sanitaryware installations, a four-stage water filtration system, and rainwater works—followed by complete testing and commissioning.
+
+The completed project reflects Electech’s commitment to technical excellence, multidisciplinary coordination, and quality craftsmanship, elevating everyday comfort, functionality, and the overall residential experience.`,
+    gallery: [
+      { src: "/images/projects/damac-hills-f307f/01.jpg", alt: "Wide view of the villa exterior with the entrance drive" },
+      { src: "/images/projects/damac-hills-f307f/02.jpg", alt: "Front elevation of the villa" },
+      { src: "/images/projects/damac-hills-f307f/03.jpg", alt: "Villa entrance and landscaped front garden" },
+      { src: "/images/projects/damac-hills-f307f/04.jpg", alt: "Double-height entrance with a tall feature wall" },
+      { src: "/images/projects/damac-hills-f307f/05.jpg", alt: "Illuminated double-height feature wall" },
+      { src: "/images/projects/damac-hills-f307f/06.jpg", alt: "Skylight chandelier above the entrance hall" },
+      { src: "/images/projects/damac-hills-f307f/07.jpg", alt: "Formal living room with recessed lighting" },
+      { src: "/images/projects/damac-hills-f307f/08.jpg", alt: "Family lounge with cove lighting" },
+      { src: "/images/projects/damac-hills-f307f/09.jpg", alt: "Piano lounge with a decorative ceiling light" },
+      { src: "/images/projects/damac-hills-f307f/10.jpg", alt: "Dining room with pendant lighting" },
+      { src: "/images/projects/damac-hills-f307f/11.jpg", alt: "Kitchen interior with recessed and under-cabinet lighting" },
+      { src: "/images/projects/damac-hills-f307f/12.jpg", alt: "Kitchen sink and joinery lighting" },
+      { src: "/images/projects/damac-hills-f307f/13.jpg", alt: "Kitchen with a built-in refrigerator" },
+      { src: "/images/projects/damac-hills-f307f/14.jpg", alt: "Kitchen breakfast bar" },
+      { src: "/images/projects/damac-hills-f307f/15.jpg", alt: "Private cinema seating with cove lighting" },
+      { src: "/images/projects/damac-hills-f307f/16.jpg", alt: "Private cinema bar" },
+      { src: "/images/projects/damac-hills-f307f/17.jpg", alt: "Private cinema screen" },
+      { src: "/images/projects/damac-hills-f307f/18.jpg", alt: "Private gym with window views and cove lighting" },
+      { src: "/images/projects/damac-hills-f307f/19.jpg", alt: "Private gym with recessed lighting" },
+      { src: "/images/projects/damac-hills-f307f/20.jpg", alt: "Glass passage beside the gym" },
+      { src: "/images/projects/damac-hills-f307f/21.jpg", alt: "Executive office with a window desk" },
+      { src: "/images/projects/damac-hills-f307f/22.jpg", alt: "Executive office desk and media wall" },
+      { src: "/images/projects/damac-hills-f307f/23.jpg", alt: "Executive office TV wall with joinery lighting" },
+      { src: "/images/projects/damac-hills-f307f/24.jpg", alt: "Master bedroom with a chandelier" },
+      { src: "/images/projects/damac-hills-f307f/25.jpg", alt: "Master wardrobe corridor" },
+      { src: "/images/projects/damac-hills-f307f/26.jpg", alt: "Master dressing console with feature lighting" },
+      { src: "/images/projects/damac-hills-f307f/27.jpg", alt: "Master dressing room" },
+      { src: "/images/projects/damac-hills-f307f/28.jpg", alt: "Bedroom with cove lighting" },
+      { src: "/images/projects/damac-hills-f307f/29.jpg", alt: "Bedroom TV wall" },
+      { src: "/images/projects/damac-hills-f307f/30.jpg", alt: "Bedroom with a wall-mounted television" },
+      { src: "/images/projects/damac-hills-f307f/31.jpg", alt: "Bedroom interior" },
+      { src: "/images/projects/damac-hills-f307f/32.jpg", alt: "Bedroom media wall" },
+      { src: "/images/projects/damac-hills-f307f/33.jpg", alt: "Bedroom with cove lighting and a daybed" },
+      { src: "/images/projects/damac-hills-f307f/34.jpg", alt: "Girls bedroom with decorative ceiling lights" },
+      { src: "/images/projects/damac-hills-f307f/35.jpg", alt: "Front view of the girls bedroom" },
+      { src: "/images/projects/damac-hills-f307f/36.jpg", alt: "Girls bedroom media wall" },
+      { src: "/images/projects/damac-hills-f307f/37.jpg", alt: "Sports-themed bedroom with display joinery" },
+      { src: "/images/projects/damac-hills-f307f/38.jpg", alt: "Dressing room with an island and linear lighting" },
+      { src: "/images/projects/damac-hills-f307f/39.jpg", alt: "Dressing room vanity" },
+      { src: "/images/projects/damac-hills-f307f/40.jpg", alt: "Wide view of the dressing room" },
+      { src: "/images/projects/damac-hills-f307f/41.jpg", alt: "Main corridor with LED lighting" },
+      { src: "/images/projects/damac-hills-f307f/42.jpg", alt: "Staircase with LED lighting" },
+      { src: "/images/projects/damac-hills-f307f/43.jpg", alt: "Stairwell with a gold chandelier" },
+      { src: "/images/projects/damac-hills-f307f/44.jpg", alt: "Gold chandelier" },
+      { src: "/images/projects/damac-hills-f307f/45.jpg", alt: "Lounge with a pop-up television" },
+      { src: "/images/projects/damac-hills-f307f/46.jpg", alt: "Double vanity with pendant lights" },
     ],
-    gallery: [],
+    galleryGroups: [
+      {
+        title: "Bathrooms",
+        photos: [
+          { src: "/images/projects/damac-hills-f307f/47.jpg", alt: "Master bathroom with sanitaryware and joinery lighting" },
+          { src: "/images/projects/damac-hills-f307f/48.jpg", alt: "Steam room" },
+          { src: "/images/projects/damac-hills-f307f/49.jpg", alt: "Girls bathroom" },
+          { src: "/images/projects/damac-hills-f307f/50.jpg", alt: "Boys bathroom" },
+          { src: "/images/projects/damac-hills-f307f/51.jpg", alt: "Kids play bathroom" },
+          { src: "/images/projects/damac-hills-f307f/52.jpg", alt: "First-floor guest bathroom" },
+          { src: "/images/projects/damac-hills-f307f/53.jpg", alt: "First-floor powder bathroom" },
+          { src: "/images/projects/damac-hills-f307f/54.jpg", alt: "Ground-floor guest bathroom" },
+          { src: "/images/projects/damac-hills-f307f/55.jpg", alt: "Ground-floor office bathroom" },
+          { src: "/images/projects/damac-hills-f307f/56.jpg", alt: "Ground-floor powder bathroom" },
+          { src: "/images/projects/damac-hills-f307f/57.jpg", alt: "Maid bathroom" },
+        ],
+      },
+      {
+        title: "Water Filtration",
+        photos: [
+          { src: "/images/projects/damac-hills-f307f/58.jpg", alt: "Outdoor enclosure for the water filtration system" },
+          { src: "/images/projects/damac-hills-f307f/59.jpg", alt: "Open water filtration cabinet with filtration vessels" },
+          { src: "/images/projects/damac-hills-f307f/60.jpg", alt: "Wide view of the four-stage water filtration system" },
+        ],
+      },
+    ],
     featured: true,
     published: true,
   },

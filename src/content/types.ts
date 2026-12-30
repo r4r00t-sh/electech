@@ -26,6 +26,8 @@ export type Story = {
   body: string;
   highlights?: string[];
   gallery: { src: string; alt: string }[];
+  /** Extra photo sets shown as tabs beside the main project slider. */
+  galleryGroups?: { title: string; photos: { src: string; alt: string }[] }[];
   testimonial?: {
     quote: string;
     author: string;

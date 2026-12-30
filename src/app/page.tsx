@@ -82,24 +82,8 @@ export default function HomePage() {
               {siteConfig.tagline}
             </h1>
             <p className="mt-4 text-[15px] font-semibold uppercase tracking-wide text-green md:text-base">
-              {[
-                "Mechanical",
-                "Electrical",
-                "Plumbing",
-                "Maintenance",
-                "Building Intelligence",
-              ].map(
-                (item, index) => (
-                  <span key={item}>
-                    {index > 0 ? (
-                      <span className="hidden md:inline"> • </span>
-                    ) : null}
-                    <span className="block whitespace-nowrap md:inline">
-                      {item}
-                    </span>
-                  </span>
-                ),
-              )}
+              <span className="block">Mechanical • Electrical • Plumbing</span>
+              <span className="block">Building Intelligence • Maintenance</span>
             </p>
             <p className="mt-5 max-w-xl text-[17px] text-white/90 md:text-lg">
               Electech delivers dependable MEP installation, system upgrades and

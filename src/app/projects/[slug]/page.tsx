@@ -4,6 +4,7 @@ import { ArrowLeft, ArrowRight } from "lucide-react";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { Section } from "@/components/ui/Section";
 import { PhotoMedia } from "@/components/ui/PhotoMedia";
+import { ProjectGalleryTabs } from "@/components/projects/ProjectGalleryTabs";
 import { ProjectSlider } from "@/components/projects/ProjectSlider";
 import { ClientSuccessStories } from "@/components/widgets/ClientSuccessStories";
 import { CtaBanner } from "@/components/widgets/CtaBanner";
@@ -78,6 +79,9 @@ export default async function StoryPage({
     ["Status", story.status],
   ].filter(Boolean) as [string, string][];
   const hasSlider = story.gallery.length > 0;
+  const photoGroups = story.galleryGroups?.length
+    ? [{ title: "Villa", photos: story.gallery }, ...story.galleryGroups]
+    : null;
 
   const body = (
     <article className="prose-mep whitespace-pre-line text-slate">
@@ -163,7 +167,9 @@ export default async function StoryPage({
 
       {hasSlider ? (
         <Section className="!pt-6 md:!pt-10">
-          <div className="grid gap-6 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)] lg:grid-rows-[auto_1fr] lg:gap-x-10 xl:gap-x-14">
+          <div
+            className={`grid gap-6 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)] lg:gap-x-10 xl:gap-x-14 ${photoGroups ? "lg:grid-rows-[auto_auto_1fr]" : "lg:grid-rows-[auto_1fr]"}`}
+          >
             <header className="lg:col-start-2 lg:row-start-1">
               <p className="text-[14px] font-semibold text-green">
                 {storyBucketLabel(story)}
@@ -177,14 +183,24 @@ export default async function StoryPage({
                 </p>
               ) : null}
             </header>
-            <div className="min-w-0 lg:col-start-1 lg:row-span-2 lg:row-start-1 lg:self-start">
-              <ProjectSlider photos={story.gallery} label={story.title} />
+            {photoGroups ? (
+              <ProjectGalleryTabs groups={photoGroups} label={story.title} />
+            ) : (
+              <div className="min-w-0 lg:col-start-1 lg:row-span-2 lg:row-start-1 lg:self-start">
+                <ProjectSlider photos={story.gallery} label={story.title} />
+              </div>
+            )}
+            <div
+              className={`min-w-0 lg:col-start-2 ${photoGroups ? "lg:row-start-3" : "lg:row-start-2"}`}
+            >
+              {body}
             </div>
-            <div className="min-w-0 lg:col-start-2 lg:row-start-2">{body}</div>
             <div className="lg:col-span-2 lg:mt-4">{factsPanel}</div>
           </div>
         </Section>
-      ) : (
+      ) : null}
+
+      {hasSlider ? null : (
         <>
           <div className="relative min-h-[52vh] overflow-hidden bg-[#0a1428]">
             <div className="absolute inset-0">
