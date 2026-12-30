@@ -102,8 +102,6 @@ The scope encompassed electrical rewiring, architectural and decorative lighting
 The completed project reflects Electech’s commitment to technical excellence, multidisciplinary coordination, and quality craftsmanship, elevating everyday comfort, functionality, and the overall residential experience.`,
     gallery: [
       { src: "/images/projects/damac-hills-f307f/01.jpg", alt: "Wide view of the villa exterior with the entrance drive" },
-      { src: "/images/projects/damac-hills-f307f/02.jpg", alt: "Front elevation of the villa" },
-      { src: "/images/projects/damac-hills-f307f/03.jpg", alt: "Villa entrance and landscaped front garden" },
       { src: "/images/projects/damac-hills-f307f/04.jpg", alt: "Double-height entrance with a tall feature wall" },
       { src: "/images/projects/damac-hills-f307f/05.jpg", alt: "Illuminated double-height feature wall" },
       { src: "/images/projects/damac-hills-f307f/06.jpg", alt: "Skylight chandelier above the entrance hall" },
