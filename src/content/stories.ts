@@ -3,8 +3,8 @@ import type { BucketId } from "@/lib/buckets";
 
 /**
  * Projects — final master (15 Nov 2026).
- * Published villa case studies. Al Zahiya and DAMAC Hills F307F use Electech project photos.
- * Commercial office projects: add with sector "Commercial Offices" in the same shape.
+ * Published case studies. Villa projects and the Powertech headquarters office use Electech project photos.
+ * Further commercial office projects: add with sector "Commercial Offices" in the same shape.
  * Legacy stories stay published:false (301 → /projects).
  */
 
@@ -237,6 +237,123 @@ The completed project reflects Electech’s commitment to technical excellence, 
       },
     ],
     featured: false,
+    published: true,
+  },
+  {
+    title: "Powertech Switchgear – Headquarters Office, Ajman",
+    slug: "powertech-switchgear-hq-ajman",
+    subtitle: "Commercial Office HVAC & Electrical Works | Ajman, UAE",
+    heroImage: "/images/projects/powertech-hq-ajman/01-reception.jpg",
+    heroAlt:
+      "Reception at the Powertech Switchgear headquarters office in Ajman",
+    hasVerifiedPhoto: true,
+    primaryBucket: "mep",
+    secondaryBuckets: ["electrical", "mechanical-plumbing"],
+    client: "Powertech Switchgear Industries FZC",
+    mainContractor: "Visualize Interior Decoration LLC",
+    location: "Ajman, UAE",
+    sector: "Commercial Offices",
+    scope:
+      "Electech delivered HVAC and electrical works for Powertech Switchgear’s headquarters office in Ajman, including air-conditioning, distribution, lighting, power and data.",
+    status: "Completed - 2026.",
+    year: "2026",
+    metaDescription:
+      "Electech delivered HVAC and electrical works for the Powertech Switchgear headquarters office in Ajman, covering air-conditioning, lighting, power and data.",
+    summary:
+      "Electech successfully delivered comprehensive HVAC and electrical works for Powertech Switchgear’s headquarters in Ajman, in collaboration with Visualize Interiors.",
+    body: `Electech successfully delivered comprehensive HVAC and electrical works for Powertech Switchgear’s headquarters in Ajman, in collaboration with Visualize Interiors.
+
+The HVAC scope included SKM 5 TR air-conditioning units, copper refrigerant piping, pre-insulated ductwork, volume control dampers, linear slot and circular diffusers, and condensate drainage systems.
+
+Electrical works encompassed distribution board installations and modifications, load scheduling, GI cable trays, power and lighting circuits, architectural lighting installations, wall sockets, floor boxes, data containment, smart switching systems and timer-controlled signage.
+
+The project demonstrates Electech’s expertise in coordinated MEP execution, quality workmanship and the delivery of reliable engineering solutions for modern commercial workplaces.`,
+    highlights: [
+      "SKM 5 TR air-conditioning units, copper refrigerant piping and condensate drainage.",
+      "Pre-insulated ductwork, volume control dampers, and linear slot and circular diffusers.",
+      "Distribution board installations and modifications, with load scheduling.",
+      "GI cable trays, power and lighting circuits, and architectural lighting.",
+      "Wall sockets, floor boxes, data containment, smart switching and timer-controlled signage.",
+    ],
+    gallery: [
+      {
+        src: "/images/projects/powertech-hq-ajman/01-reception.jpg",
+        alt: "Reception desk facing the illuminated Powertech Mobility wall sign",
+      },
+      {
+        src: "/images/projects/powertech-hq-ajman/02-open-office.jpg",
+        alt: "Open-plan office with white desks, red screens and linear ceiling lights",
+      },
+      {
+        src: "/images/projects/powertech-hq-ajman/03-workstations.jpg",
+        alt: "Workstation rows with red desk screens beside a glazed meeting room",
+      },
+      {
+        src: "/images/projects/powertech-hq-ajman/04-meeting-room.jpg",
+        alt: "Glazed meeting room with a conference table and pendant lights",
+      },
+      {
+        src: "/images/projects/powertech-hq-ajman/05-office-corridor.jpg",
+        alt: "Office corridor between glazed meeting rooms and the open workspace",
+      },
+      {
+        src: "/images/projects/powertech-hq-ajman/06-meeting-room-ceiling.jpg",
+        alt: "Meeting room ceiling with pendant lights, downlights and a black mesh recess",
+      },
+      {
+        src: "/images/projects/powertech-hq-ajman/07-meeting-room-pendants.jpg",
+        alt: "Three circular pendant lights suspended in the meeting room",
+      },
+      {
+        src: "/images/projects/powertech-hq-ajman/08-exposed-ceiling-corridor.jpg",
+        alt: "Corridor with exposed ductwork, a circular diffuser and pendant lights",
+      },
+      {
+        src: "/images/projects/powertech-hq-ajman/09-circular-diffusers.jpg",
+        alt: "Ceiling with circular air diffusers and a linear slot diffuser",
+      },
+      {
+        src: "/images/projects/powertech-hq-ajman/10-linear-slot-diffuser.jpg",
+        alt: "Linear slot diffuser set into a white ceiling beside a downlight",
+      },
+      {
+        src: "/images/projects/powertech-hq-ajman/11-dual-slot-diffuser.jpg",
+        alt: "Twin linear slot diffusers in a bulkhead beside a glazed partition",
+      },
+      {
+        src: "/images/projects/powertech-hq-ajman/12-recessed-light-frame.jpg",
+        alt: "Square recessed light frame with sprinklers and detectors inside it",
+      },
+      {
+        src: "/images/projects/powertech-hq-ajman/13-slot-diffuser-detail.jpg",
+        alt: "Linear slot diffuser running along a gypsum ceiling bulkhead",
+      },
+      {
+        src: "/images/projects/powertech-hq-ajman/14-slot-diffuser-downlights.jpg",
+        alt: "Linear slot diffuser beside recessed downlights in the meeting room",
+      },
+      {
+        src: "/images/projects/powertech-hq-ajman/15-slot-diffuser-screen.jpg",
+        alt: "Linear slot diffuser in the ceiling above an office display screen",
+      },
+      {
+        src: "/images/projects/powertech-hq-ajman/16-high-level-grille.jpg",
+        alt: "High-level grille and red pipework above a glazed office partition",
+      },
+      {
+        src: "/images/projects/powertech-hq-ajman/17-ceiling-services.jpg",
+        alt: "Open ceiling showing ductwork and a linear slot diffuser",
+      },
+      {
+        src: "/images/projects/powertech-hq-ajman/18-distribution-boards.jpg",
+        alt: "Wall-mounted distribution boards with galvanised cable tray and trunking",
+      },
+      {
+        src: "/images/projects/powertech-hq-ajman/19-outdoor-condensers.jpg",
+        alt: "Outdoor air-conditioning condenser units mounted on the headquarters building",
+      },
+    ],
+    featured: true,
     published: true,
   },
 
@@ -621,6 +738,16 @@ export function getFeaturedStories(limit = 3) {
 export function getRelatedStories(story: Story, limit = 3) {
   const pool = getPublishedStories().filter((s) => s.slug !== story.slug);
 
+  const family = (sector?: string) => {
+    if (sector === "Residential" || sector === "Residential Villas") {
+      return "Residential";
+    }
+    if (sector === "Commercial" || sector === "Commercial Offices") {
+      return "Commercial";
+    }
+    return sector;
+  };
+
   const score = (candidate: Story) => {
     let n = 0;
     if (story.sector && candidate.sector === story.sector) n += 20;
@@ -628,17 +755,19 @@ export function getRelatedStories(story: Story, limit = 3) {
     for (const b of story.secondaryBuckets) {
       if (hasBucket(candidate, b)) n += 2;
     }
+    const storyFamily = family(story.sector);
+    const candidateFamily = family(candidate.sector);
     if (
-      story.sector &&
-      story.sector !== "Residential" &&
-      candidate.sector === "Residential"
+      storyFamily &&
+      storyFamily !== "Residential" &&
+      candidateFamily === "Residential"
     ) {
       n -= 50;
     }
     if (
-      story.sector === "Residential" &&
-      candidate.sector &&
-      candidate.sector !== "Residential"
+      storyFamily === "Residential" &&
+      candidateFamily &&
+      candidateFamily !== "Residential"
     ) {
       n -= 10;
     }

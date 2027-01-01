@@ -75,6 +75,8 @@ export default async function StoryPage({
   const facts = [
     ["Location", story.location],
     story.sector ? ["Sector", story.sector] : null,
+    story.client ? ["End client", story.client] : null,
+    story.mainContractor ? ["Main contractor", story.mainContractor] : null,
     ["Electech scope", story.scope],
     ["Status", story.status],
   ].filter(Boolean) as [string, string][];
@@ -133,7 +135,7 @@ export default async function StoryPage({
         Project facts
       </h2>
       <dl
-        className={`mt-4 text-[15px] ${hasSlider ? "grid gap-4 sm:grid-cols-2 lg:grid-cols-[1fr_1fr_2fr_1fr] lg:gap-8" : "space-y-4"}`}
+        className={`mt-4 text-[15px] ${hasSlider ? "grid gap-4 sm:grid-cols-2 lg:grid-cols-3 lg:gap-8" : "space-y-4"}`}
       >
         {facts.map(([label, value]) => (
           <div key={label}>
