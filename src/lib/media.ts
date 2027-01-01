@@ -402,6 +402,11 @@ export const storyImages: Record<string, MediaRef> = {
     alt: "Exterior of the refurbished private villa in Damac Hills, Dubai",
     objectPosition: "center center",
   },
+  "powertech-switchgear-hq-ajman": {
+    src: "/images/projects/powertech-hq-ajman/01-reception.jpg",
+    alt: "Reception at the Powertech Switchgear headquarters office in Ajman",
+    objectPosition: "center center",
+  },
   "mep-works-amazon-ecommerce-office": {
     ...works.commercialOffice,
     objectPosition: "center center",

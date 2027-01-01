@@ -13,6 +13,8 @@ export type Story = {
   secondaryBuckets: BucketId[];
   /** Omit when the client has not supplied a publishable client name. */
   client?: string;
+  /** Main contractor, when supplied for publication. */
+  mainContractor?: string;
   location: string;
   /** Omit when sector is unconfirmed (e.g. government vs commercial). */
   sector?: string;

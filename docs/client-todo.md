@@ -33,7 +33,8 @@ All 39 logos are currently `approved: true` on the live site (flipped at client 
 - [ ] Supply / approve Electech photos for Dubai Hills Villa 256, Villa 39, DAMAC Hills Villa F307F (galleries + heroes).
 - [ ] F307F: confirm whether optional four-stage water filtration was authorised and installed — until then copy uses “water filtration provisions”.
 - [ ] Confirm publication permission for each project name / location naming.
-- [ ] Two commercial-office project write-ups still outstanding (same card/detail format).
+- [x] Powertech Switchgear headquarters office, Ajman — commercial office project published with Electech photos.
+- [ ] One further commercial-office project write-up still outstanding (same card/detail format).
 - [ ] Legacy 12 “Client Success Stories” remain `published: false` (301 → `/projects`) until scope + naming permissions verified.
 
 ## Solar
