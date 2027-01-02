@@ -3,7 +3,7 @@ import type { BucketId } from "@/lib/buckets";
 
 /**
  * Projects — final master (15 Nov 2026).
- * Published case studies. Villa projects, the Powertech headquarters office and the Choithrams supermarket use Electech project photos.
+ * Published case studies. Villa projects, the Powertech headquarters office, the Choithrams supermarket and Make-up Studio use Electech project photos. CRI Insurance uses the supplied interior design concepts.
  * Further commercial office projects: add with sector "Commercial Offices" in the same shape.
  * Retail projects: add with sector "Retail & F&B" or "Retail & Beauty" in the same shape.
  * Legacy stories stay published:false (301 → /projects).
@@ -575,6 +575,105 @@ The scope also included data points and connectivity infrastructure, air-conditi
       {
         src: "/images/projects/makeup-studio-mall-of-emirates/14-mall-entrance.jpg",
         alt: "Make-up Studio entrance from the Mall of Emirates corridor",
+      },
+    ],
+    featured: true,
+    published: true,
+  },
+  {
+    title: "CRI Insurance – Commercial Office, Deira",
+    slug: "cri-insurance-deira-office",
+    subtitle: "Turnkey Interior Fit-Out & MEP Works | Deira, Dubai",
+    heroImage: "/images/projects/cri-insurance-deira/01-open-office.jpg",
+    heroAlt:
+      "Design concept for the CRI Insurance open office in Deira, Dubai",
+    hasVerifiedPhoto: true,
+    primaryBucket: "mep",
+    secondaryBuckets: ["electrical", "mechanical-plumbing"],
+    client: "CRI Insurance",
+    mainContractor: "Electech",
+    location: "Deira, Dubai",
+    sector: "Commercial Offices",
+    scope:
+      "Electech delivered the complete turnkey interior fit-out and MEP works for the CRI Insurance commercial office in Deira, Dubai.",
+    status: "Completed.",
+    metaDescription:
+      "Electech completed the turnkey interior fit-out and MEP works for the CRI Insurance office in Deira, Dubai, including lighting, power, data, HVAC and ELV.",
+    summary:
+      "Electech completed the turnkey interior fit-out and MEP works for the CRI Insurance commercial office in Deira, Dubai, covering partitions, finishes, furniture, electrical, HVAC and ELV systems through handover.",
+    body: `Electech acted as general contractor for the CRI Insurance commercial office in Deira, Dubai, and completed the turnkey interior fit-out together with the MEP works.
+
+The interior scope covered office partitions, glazed doors, false ceilings, flooring, painting, and executive and workstation furniture. MEP works included electrical distribution, architectural lighting, power and data installations, and HVAC modifications. ELV works covered CCTV, access control and structured cabling.
+
+The project was closed out through testing, commissioning and final handover. The images on this page are the proposed interior design concepts supplied for the office upgrade.`,
+    highlights: [
+      "Office partitions, glazed doors, false ceilings, flooring and painting.",
+      "Executive and workstation furniture.",
+      "Electrical distribution, architectural lighting, and power and data installations.",
+      "HVAC modifications.",
+      "CCTV, access control and structured cabling.",
+      "Testing, commissioning and final project handover.",
+    ],
+    gallery: [
+      {
+        src: "/images/projects/cri-insurance-deira/01-open-office.jpg",
+        alt: "Design concept of the CRI Insurance open office with workstation benches and linear lights",
+      },
+      {
+        src: "/images/projects/cri-insurance-deira/02-executive-office.jpg",
+        alt: "Design concept of the executive office with a timber desk and lounge seating",
+      },
+      {
+        src: "/images/projects/cri-insurance-deira/03-meeting-room.jpg",
+        alt: "Design concept of the meeting room with a conference table and roller blinds",
+      },
+      {
+        src: "/images/projects/cri-insurance-deira/04-workstation-rows.jpg",
+        alt: "Design concept of workstation rows facing the glazed meeting room",
+      },
+      {
+        src: "/images/projects/cri-insurance-deira/05-open-office-reverse.jpg",
+        alt: "Design concept of the open office looking toward the CRI Insurance wall sign",
+      },
+      {
+        src: "/images/projects/cri-insurance-deira/06-workstation-bench.jpg",
+        alt: "Design concept of a shared workstation bench beside a glazed partition",
+      },
+      {
+        src: "/images/projects/cri-insurance-deira/07-pendant-lights.jpg",
+        alt: "Design concept of pendant lights suspended above the workstation desks",
+      },
+      {
+        src: "/images/projects/cri-insurance-deira/08-office-circulation.jpg",
+        alt: "Design concept of office circulation around the branded column and workstations",
+      },
+      {
+        src: "/images/projects/cri-insurance-deira/09-glass-partitions.jpg",
+        alt: "Design concept of frosted glass partitions enclosing the meeting room",
+      },
+      {
+        src: "/images/projects/cri-insurance-deira/10-executive-entrance.jpg",
+        alt: "Design concept of the executive office entrance through a glass door",
+      },
+      {
+        src: "/images/projects/cri-insurance-deira/11-executive-lounge.jpg",
+        alt: "Design concept of the executive lounge with a sofa and coffee table",
+      },
+      {
+        src: "/images/projects/cri-insurance-deira/12-executive-desk.jpg",
+        alt: "Design concept of the executive desk, shelving and visitor seating",
+      },
+      {
+        src: "/images/projects/cri-insurance-deira/13-executive-glazing.jpg",
+        alt: "Design concept of the executive office seen through the glazed partition",
+      },
+      {
+        src: "/images/projects/cri-insurance-deira/14-corridor.jpg",
+        alt: "Design concept of the corridor beside the glazed executive office",
+      },
+      {
+        src: "/images/projects/cri-insurance-deira/15-team-workstations.jpg",
+        alt: "Design concept of the team workstation zone with the CRI Insurance wall sign",
       },
     ],
     featured: true,
