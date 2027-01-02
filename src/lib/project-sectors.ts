@@ -35,6 +35,7 @@ export const PROJECT_SECTOR_FILTERS: ProjectSectorFilter[] = [
     match: (s) =>
       s.sector === "Retail" ||
       s.sector === "Retail & F&B" ||
+      s.sector === "Retail & Beauty" ||
       s.sector === "F&B",
   },
   {
@@ -54,6 +55,7 @@ export const PROJECT_SECTOR_FILTERS: ProjectSectorFilter[] = [
         "Residential",
         "Retail",
         "Retail & F&B",
+        "Retail & Beauty",
         "F&B",
         "Hospitality",
       ].includes(s.sector);
