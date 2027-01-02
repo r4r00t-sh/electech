@@ -407,6 +407,11 @@ export const storyImages: Record<string, MediaRef> = {
     alt: "Reception at the Powertech Switchgear headquarters office in Ajman",
     objectPosition: "center center",
   },
+  "choithrams-supermarket-masakin-al-furjan": {
+    src: "/images/projects/choithrams-masakin-al-furjan/01-entrance-front.jpg",
+    alt: "Entrance to the Choithrams supermarket at Masakin Al Furjan, Dubai",
+    objectPosition: "center center",
+  },
   "mep-works-amazon-ecommerce-office": {
     ...works.commercialOffice,
     objectPosition: "center center",
