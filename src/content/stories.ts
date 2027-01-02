@@ -5,7 +5,7 @@ import type { BucketId } from "@/lib/buckets";
  * Projects — final master (15 Nov 2026).
  * Published case studies. Villa projects, the Powertech headquarters office and the Choithrams supermarket use Electech project photos.
  * Further commercial office projects: add with sector "Commercial Offices" in the same shape.
- * Retail projects: add with sector "Retail & F&B" in the same shape.
+ * Retail projects: add with sector "Retail & F&B" or "Retail & Beauty" in the same shape.
  * Legacy stories stay published:false (301 → /projects).
  */
 
@@ -482,6 +482,104 @@ Approvals and documentation ran from shop drawings, TDS, MSRA and sample approva
     featured: true,
     published: true,
   },
+  {
+    title: "Make-up Studio – Mall of Emirates",
+    slug: "makeup-studio-mall-of-emirates",
+    subtitle: "Retail & Beauty MEP Fit-Out | Dubai, UAE",
+    heroImage: "/images/projects/makeup-studio-mall-of-emirates/01-storefront.jpg",
+    heroAlt: "Storefront of Make-up Studio at Mall of Emirates, Dubai",
+    hasVerifiedPhoto: true,
+    primaryBucket: "mep",
+    secondaryBuckets: ["electrical", "mechanical-plumbing"],
+    client: "Make-up Studio",
+    mainContractor: "Arco Interiors",
+    location: "Mall of Emirates, Dubai",
+    sector: "Retail & Beauty",
+    scope:
+      "Electech delivered integrated electrical, HVAC and ELV works for the Make-up Studio cosmetics outlet at Mall of Emirates.",
+    status: "Completed.",
+    metaDescription:
+      "Electech delivered electrical, HVAC and ELV works for Make-up Studio at Mall of Emirates, coordinated with lighting, makeup stations and retail displays.",
+    summary:
+      "Electech delivered integrated MEP solutions for Make-up Studio, a premium cosmetics retail outlet at Mall of Emirates, Dubai, in collaboration with Arco Interiors.",
+    body: `Electech delivered integrated MEP solutions for Make-up Studio, a premium cosmetics retail outlet at Mall of Emirates, Dubai, in collaboration with Arco Interiors.
+
+The project involved the execution of electrical, HVAC and ELV infrastructure, carefully coordinated with the studio's distinctive architectural design, theatrical lighting, illuminated makeup stations and retail displays.
+
+Electrical works covered power distribution and general power installations, architectural, theatrical, accent and display lighting, power for illuminated signage and branding, and pop-up sockets and power provisions for the makeup stations.
+
+The scope also included data points and connectivity infrastructure, air-conditioning and air distribution, ELV containment and associated service coordination, and integration of MEP services with specialist retail fixtures and interior finishes.`,
+    highlights: [
+      "Electrical power distribution and general power installations.",
+      "Architectural, theatrical, accent and display lighting.",
+      "Power supply for illuminated signage and branding elements.",
+      "Pop-up sockets and power provisions for makeup stations.",
+      "Data points and connectivity infrastructure.",
+      "Air-conditioning and air distribution works.",
+      "ELV containment and associated service coordination.",
+      "Integration of MEP services with specialist retail fixtures and interior finishes.",
+    ],
+    gallery: [
+      {
+        src: "/images/projects/makeup-studio-mall-of-emirates/01-storefront.jpg",
+        alt: "Make-up Studio storefront opening onto the Mall of Emirates concourse",
+      },
+      {
+        src: "/images/projects/makeup-studio-mall-of-emirates/02-sales-floor.jpg",
+        alt: "Sales floor with illuminated makeup stations and track lighting",
+      },
+      {
+        src: "/images/projects/makeup-studio-mall-of-emirates/03-bath-body-wall.jpg",
+        alt: "Bath and body display wall with backlit mirrors and track lighting",
+      },
+      {
+        src: "/images/projects/makeup-studio-mall-of-emirates/04-ceiling-feature.jpg",
+        alt: "Suspended white ceiling panels, track lights and circular diffusers",
+      },
+      {
+        src: "/images/projects/makeup-studio-mall-of-emirates/05-makeup-stations.jpg",
+        alt: "Illuminated makeup stations beneath the Make-up Studio wall sign",
+      },
+      {
+        src: "/images/projects/makeup-studio-mall-of-emirates/06-rear-wall.jpg",
+        alt: "Rear display wall with screens, mirrors and a circular ceiling diffuser",
+      },
+      {
+        src: "/images/projects/makeup-studio-mall-of-emirates/07-mall-glazing.jpg",
+        alt: "Store interior facing the glazed mall frontage and ceiling track lights",
+      },
+      {
+        src: "/images/projects/makeup-studio-mall-of-emirates/08-display-tables.jpg",
+        alt: "Freestanding display tables beneath theatrical ceiling lighting",
+      },
+      {
+        src: "/images/projects/makeup-studio-mall-of-emirates/09-window-stations.jpg",
+        alt: "Makeup stations beside the mall window and a digital display",
+      },
+      {
+        src: "/images/projects/makeup-studio-mall-of-emirates/10-cash-desk.jpg",
+        alt: "Cash desk facing the Make-up Studio sign and mall glazing",
+      },
+      {
+        src: "/images/projects/makeup-studio-mall-of-emirates/11-display-wall.jpg",
+        alt: "Back wall with digital screens, mirrors and product shelving",
+      },
+      {
+        src: "/images/projects/makeup-studio-mall-of-emirates/12-ceiling-services.jpg",
+        alt: "Ceiling with circular diffusers, downlights and theatrical spotlights",
+      },
+      {
+        src: "/images/projects/makeup-studio-mall-of-emirates/13-wide-sales-floor.jpg",
+        alt: "Wide view of the sales floor with product displays and ceiling lighting",
+      },
+      {
+        src: "/images/projects/makeup-studio-mall-of-emirates/14-mall-entrance.jpg",
+        alt: "Make-up Studio entrance from the Mall of Emirates corridor",
+      },
+    ],
+    featured: true,
+    published: true,
+  },
 
   // --- Template for upcoming commercial-office projects (sector: "Commercial Offices") ---
   // {
@@ -870,6 +968,14 @@ export function getRelatedStories(story: Story, limit = 3) {
     }
     if (sector === "Commercial" || sector === "Commercial Offices") {
       return "Commercial";
+    }
+    if (
+      sector === "Retail" ||
+      sector === "Retail & F&B" ||
+      sector === "Retail & Beauty" ||
+      sector === "F&B"
+    ) {
+      return "Retail";
     }
     return sector;
   };

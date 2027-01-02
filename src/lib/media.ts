@@ -412,6 +412,11 @@ export const storyImages: Record<string, MediaRef> = {
     alt: "Entrance to the Choithrams supermarket at Masakin Al Furjan, Dubai",
     objectPosition: "center center",
   },
+  "makeup-studio-mall-of-emirates": {
+    src: "/images/projects/makeup-studio-mall-of-emirates/01-storefront.jpg",
+    alt: "Storefront of Make-up Studio at Mall of Emirates, Dubai",
+    objectPosition: "center center",
+  },
   "mep-works-amazon-ecommerce-office": {
     ...works.commercialOffice,
     objectPosition: "center center",
