@@ -3,8 +3,9 @@ import type { BucketId } from "@/lib/buckets";
 
 /**
  * Projects — final master (15 Nov 2026).
- * Published case studies. Villa projects and the Powertech headquarters office use Electech project photos.
+ * Published case studies. Villa projects, the Powertech headquarters office and the Choithrams supermarket use Electech project photos.
  * Further commercial office projects: add with sector "Commercial Offices" in the same shape.
+ * Retail projects: add with sector "Retail & F&B" in the same shape.
  * Legacy stories stay published:false (301 → /projects).
  */
 
@@ -351,6 +352,131 @@ The project demonstrates Electech’s expertise in coordinated MEP execution, qu
       {
         src: "/images/projects/powertech-hq-ajman/19-outdoor-condensers.jpg",
         alt: "Outdoor air-conditioning condenser units mounted on the headquarters building",
+      },
+    ],
+    featured: true,
+    published: true,
+  },
+  {
+    title: "Choithrams Supermarket – Masakin Al Furjan",
+    slug: "choithrams-supermarket-masakin-al-furjan",
+    subtitle: "Turnkey MEP Fit-Out | Dubai, UAE",
+    heroImage: "/images/projects/choithrams-masakin-al-furjan/01-entrance-front.jpg",
+    heroAlt:
+      "Entrance to the Choithrams supermarket at Masakin Al Furjan, Dubai",
+    hasVerifiedPhoto: true,
+    primaryBucket: "mep",
+    secondaryBuckets: ["electrical", "mechanical-plumbing", "fire-protection"],
+    client: "Choithrams",
+    mainContractor: "Multiline Design & Contracting LLC",
+    location: "Masakin Al Furjan, Block H, Al Furjan, Dubai",
+    sector: "Retail & F&B",
+    scope:
+      "Electech delivered the complete MEP, fire and life safety, and authority approval package for the Choithrams supermarket at Masakin Al Furjan.",
+    status: "Completed - final handover.",
+    metaDescription:
+      "Electech delivered turnkey MEP, fire and life safety works for the Choithrams supermarket in Masakin Al Furjan, with DEWA and DCD approvals.",
+    summary:
+      "Partnering with Multiline Design & Contracting LLC, Electech delivered the complete MEP, fire and life safety, and authority approval package for the Choithrams branch at Masakin Al Furjan, from shop drawings through commissioning and handover.",
+    body: `Partnering with Multiline Design & Contracting LLC for Choithrams, Electech delivered the complete A–Z MEP, fire and life safety, and authority approval package for the Masakin Al Furjan branch.
+
+From shop drawings and material approvals through to commissioning and final handover, the works were coordinated with multiple FM teams, landlord representatives and Dubai authorities to support uninterrupted power, balanced cooling and operational readiness for a 24/7 supermarket.
+
+Electrical and power works covered complete power and lighting, armoured cabling, main DB and UPS DB installations, floor boxes, data containment, chiller isolators, and emergency and exit lighting.
+
+HVAC and refrigeration support included chilled water AC units, DX units and air curtains, PI supply ducting with VCDs, droppers and round diffusers, GI extract ducting, and chiller drainage lines.
+
+Fire and life safety works covered DCD-compliant fire alarm and fire fighting installation.
+
+Approvals and documentation ran from shop drawings, TDS, MSRA and sample approvals through to full DEWA and DCD approvals and multi-FM coordination.`,
+    highlights: [
+      "Complete power and lighting works, armoured cabling, main DB and UPS DB installations, floor boxes and data containment.",
+      "Chiller isolators, and emergency and exit lighting.",
+      "Chilled water AC units, DX units and air curtains, with PI supply ducting, VCDs, droppers and round diffusers.",
+      "GI extract ducting and chiller drainage lines.",
+      "DCD-compliant fire alarm and fire fighting works.",
+      "Shop drawings, TDS, MSRA and sample approvals, with full DEWA and DCD approvals and multi-FM coordination.",
+    ],
+    gallery: [
+      {
+        src: "/images/projects/choithrams-masakin-al-furjan/01-entrance-front.jpg",
+        alt: "Front entrance of the Choithrams supermarket with the bilingual store sign",
+      },
+      {
+        src: "/images/projects/choithrams-masakin-al-furjan/02-entrance-landscaping.jpg",
+        alt: "Angled view of the Choithrams entrance framed by trees and flowering shrubs",
+      },
+      {
+        src: "/images/projects/choithrams-masakin-al-furjan/03-opening-ceremony.jpg",
+        alt: "Opening ceremony ribbon cutting at the Choithrams supermarket entrance",
+      },
+      {
+        src: "/images/projects/choithrams-masakin-al-furjan/04-chilled-ceiling-services.jpg",
+        alt: "Exposed ceiling services above the chilled section, with linear lights and ductwork",
+      },
+      {
+        src: "/images/projects/choithrams-masakin-al-furjan/05-thank-you-exit.jpg",
+        alt: "Thank You sign above the supermarket exit doors",
+      },
+      {
+        src: "/images/projects/choithrams-masakin-al-furjan/06-checkout-signs.jpg",
+        alt: "Illuminated checkout signs hanging beneath the exposed ceiling",
+      },
+      {
+        src: "/images/projects/choithrams-masakin-al-furjan/07-checkout-ceiling.jpg",
+        alt: "Checkout ceiling with ductwork, cable tray, cameras and linear lighting",
+      },
+      {
+        src: "/images/projects/choithrams-masakin-al-furjan/08-ceiling-services.jpg",
+        alt: "Wide view of supermarket ceiling services, diffusers and suspended equipment",
+      },
+      {
+        src: "/images/projects/choithrams-masakin-al-furjan/09-chilled-ceiling-detail.jpg",
+        alt: "Close view of ductwork, cameras and an insect killer above the chilled section",
+      },
+      {
+        src: "/images/projects/choithrams-masakin-al-furjan/10-frozen-sign.jpg",
+        alt: "Frozen section sign beneath exposed ductwork and ceiling diffusers",
+      },
+      {
+        src: "/images/projects/choithrams-masakin-al-furjan/11-bulkhead-diffuser.jpg",
+        alt: "Timber bulkhead with a circular ceiling diffuser and suspended light",
+      },
+      {
+        src: "/images/projects/choithrams-masakin-al-furjan/12-checkout-services.jpg",
+        alt: "Checkout area ceiling with ductwork, linear lights and checkout signs",
+      },
+      {
+        src: "/images/projects/choithrams-masakin-al-furjan/13-frozen-aisle-ceiling.jpg",
+        alt: "Frozen aisle ceiling with linear lighting, ductwork and cameras",
+      },
+      {
+        src: "/images/projects/choithrams-masakin-al-furjan/14-chilled-cabinets.jpg",
+        alt: "Row of glass-door chilled cabinets beneath the Chilled section sign",
+      },
+      {
+        src: "/images/projects/choithrams-masakin-al-furjan/15-ceiling-feature.jpg",
+        alt: "Decorative ceiling feature, cameras and checkout signs in the sales area",
+      },
+      {
+        src: "/images/projects/choithrams-masakin-al-furjan/16-linear-lighting.jpg",
+        alt: "Linear ceiling lights, a security camera and round air diffusers",
+      },
+      {
+        src: "/images/projects/choithrams-masakin-al-furjan/17-service-cabinets.jpg",
+        alt: "Wall of labelled electrical and service cabinets in the supermarket",
+      },
+      {
+        src: "/images/projects/choithrams-masakin-al-furjan/18-ceiling-camera.jpg",
+        alt: "Ceiling-mounted security camera beside painted ductwork",
+      },
+      {
+        src: "/images/projects/choithrams-masakin-al-furjan/19-insect-killer.jpg",
+        alt: "Suspended insect killer beneath ductwork and a linear light",
+      },
+      {
+        src: "/images/projects/choithrams-masakin-al-furjan/20-distribution-panel.jpg",
+        alt: "Wall-mounted electrical distribution panel with indicator lamps",
       },
     ],
     featured: true,
