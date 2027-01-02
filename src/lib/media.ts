@@ -417,6 +417,11 @@ export const storyImages: Record<string, MediaRef> = {
     alt: "Storefront of Make-up Studio at Mall of Emirates, Dubai",
     objectPosition: "center center",
   },
+  "cri-insurance-deira-office": {
+    src: "/images/projects/cri-insurance-deira/01-open-office.jpg",
+    alt: "Design concept for the CRI Insurance open office in Deira, Dubai",
+    objectPosition: "center center",
+  },
   "mep-works-amazon-ecommerce-office": {
     ...works.commercialOffice,
     objectPosition: "center center",
